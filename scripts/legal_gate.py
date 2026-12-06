@@ -24,7 +24,8 @@ BOT = "Travel site bot"
 OWN_HOSTS = {"noravellestays.com", "www.noravellestays.com"}
 
 # Jekyll exclude plus dot-directories. Keep this aligned with _config.yml.
-UNPUBLISHED_PREFIXES = ("drafts/", "tests/", "content-review/", "scripts/")
+# archive/ holds retired page copies and is not part of the public site.
+UNPUBLISHED_PREFIXES = ("drafts/", "tests/", "content-review/", "scripts/", "archive/")
 SKIP_PREFIXES = (
     ".git/",
     ".github/",

@@ -97,6 +97,14 @@ Every URL path for the static site (`noravellestays.com`):
 - `/ops/SEO_PUSH_NOTES.md`
 - `/ops/REVENUE_GATE.md`
 
+## Unpublished archive copies
+
+Kept in `archive/` so retired page text is not deleted. Jekyll excludes that folder. Each copy is `noindex`.
+
+- `/archive/travel-tuesday-2026-as-of-2026-10-28/` (repo version before the 1 December sale list)
+- `/archive/travel-tuesday-2026-as-of-2026-12-01/` (live page as served on 6 December 2026, before the recap)
+- `/archive/thanksgiving-2026-as-of-2026-10-27/` (planning guide before the recap)
+
 **Total HTML routes:** 76
 
 **Brand:** Noravelle Stays · Contact subject `[Contact: Noravelle Stays]`
