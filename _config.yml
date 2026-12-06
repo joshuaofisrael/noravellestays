@@ -8,7 +8,7 @@ include:
   - llms.txt
 
 # Setting exclude replaces the Jekyll defaults, so the defaults are repeated.
-# drafts, content-review, scripts, and tests must not be in the published site.
+# drafts, content-review, scripts, tests, and archive must not be in the published site.
 exclude:
   - .sass-cache/
   - .jekyll-cache/
@@ -24,3 +24,4 @@ exclude:
   - content-review/
   - scripts/
   - tests/
+  - archive/
