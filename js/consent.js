@@ -72,7 +72,7 @@
 
     var text = document.createElement("p");
     text.id = "cookie-banner-text";
-    text.textContent = "We use Google Analytics cookies only if you accept. Reject leaves those cookies off. ";
+    text.textContent = "Google Analytics loads on every visit. In the EEA, UK, and Switzerland, analytics cookies are set only if you accept. Elsewhere, analytics is on unless you reject. ";
     var privacy = document.createElement("a");
     privacy.href = "/privacy/";
     privacy.textContent = "Privacy";
