@@ -37,6 +37,9 @@ Every URL path for the static site (`noravellestays.com`):
 - `/guides/charleston-weekend-trip/`
 - `/guides/denver-weekend-trip/`
 - `/guides/how-we-pick-luxury-hotels/`
+- `/guides/what-hotel-view-labels-mean/`
+- `/guides/how-to-ask-for-a-quiet-hotel-room/`
+- `/guides/king-two-queens-or-connecting-rooms/`
 - `/guides/boutique-vs-luxury-hotel/`
 - `/guides/what-are-hotel-resort-fees/`
 - `/guides/nashville-weekend-trip/`
