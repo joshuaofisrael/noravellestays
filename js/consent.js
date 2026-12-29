@@ -20,7 +20,7 @@
 
   function update(value) {
     if (typeof window.gtag !== "function") return;
-    window.gtag("consent", "update", { analytics_storage: value });
+    window.gtag("consent", "update", { analytics_storage: value, ad_storage: value, ad_user_data: value, ad_personalization: value });
   }
 
   function gaCookieNames() {
@@ -72,7 +72,7 @@
 
     var text = document.createElement("p");
     text.id = "cookie-banner-text";
-    text.textContent = "We use Google Analytics cookies only if you accept. Reject leaves those cookies off. ";
+    text.textContent = "Google Analytics loads on every visit. In the EEA, UK, and Switzerland, analytics cookies are set only if you accept. Elsewhere, analytics is on unless you reject. The same choice also covers advertising cookies for Google AdSense. ";
     var privacy = document.createElement("a");
     privacy.href = "/privacy/";
     privacy.textContent = "Privacy";
