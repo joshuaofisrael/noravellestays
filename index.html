@@ -4,6 +4,41 @@
   <meta name="google-site-verification" content="OCr834lioPt7386vBlh8TlfQcsx4UwRDw5XI3WgbFHY">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Google tag (gtag.js) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'analytics_storage': 'denied',
+    'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],
+    'wait_for_update': 500
+  });
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'analytics_storage': 'granted'
+  });
+  try {
+    var storedConsent = localStorage.getItem('mtm-analytics-consent');
+    if (storedConsent === 'denied') {
+      gtag('consent', 'update', { 'analytics_storage': 'denied', 'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied' });
+    } else if (storedConsent === 'granted') {
+      gtag('consent', 'update', { 'analytics_storage': 'granted', 'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted' });
+    }
+  } catch (e) {}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YRJCXW4XNK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YRJCXW4XNK');
+</script>
   <title>Which Hotel Room Should You Book? US Hotel Room Guides | Noravelle Stays</title>
   <meta name="description" content="Which room to ask for at US hotels: the best room types, floors and views to request, which rooms to avoid, and how to ask. Sourced from official hotel pages.">
   <link rel="canonical" href="https://noravellestays.com/">
@@ -110,30 +145,9 @@
 }
 </script>
 
-<!-- Google tag (gtag.js) -->
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('consent', 'default', {
-    'analytics_storage': 'denied',
-    'ad_storage': 'denied',
-    'ad_user_data': 'denied',
-    'ad_personalization': 'denied'
-  });
-  try {
-    if (localStorage.getItem('mtm-analytics-consent') === 'granted') {
-      gtag('consent', 'update', { 'analytics_storage': 'granted' });
-    }
-  } catch (e) {}
-</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YRJCXW4XNK"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-YRJCXW4XNK');
-</script>
-<script src="/js/consent.js" defer></script>
+<script src="/js/consent.js?v=ads1228" defer></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5681559774142917" crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-5681559774142917">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -161,7 +175,7 @@
 
     <section class="hero hero-photo">
       <div class="hero-media">
-        <img src="/assets/img/hero-lobby.webp" width="1280" height="720" alt="Illustrative photograph of the lobby at The Fullerton Bay Hotel in Singapore, not a hotel reviewed on this site." fetchpriority="high" decoding="async">
+        <img src="/assets/img/hero-lobby.webp" srcset="/assets/img/hero-lobby-800.webp 800w, /assets/img/hero-lobby.webp 1280w" sizes="(max-width: 840px) 100vw, 800px" width="1280" height="720" alt="Illustrative photograph of the lobby at The Fullerton Bay Hotel in Singapore, not a hotel reviewed on this site." fetchpriority="high" decoding="async">
         <div class="hero-scrim" aria-hidden="true"></div>
         <div class="wrap hero-copy">
           <p class="section-label" style="color:#d7fffb;">Which room to ask for</p>
@@ -191,8 +205,23 @@
           <p>Oceanfront vs Beachside rooms, the suites and which rooms miss the sea view.</p>
           <a class="card-link" href="/best-rooms/ponte-vedra-inn-and-club/">Best rooms at Ponte Vedra Inn &amp; Club</a>
         </article>
+        <article class="card">
+          <h2>Bellagio, Las Vegas</h2>
+          <p>Fountain View King faces the fountains. The hotel does not publish a floor chart.</p>
+          <a class="card-link" href="/best-rooms/bellagio-las-vegas/">Which room to ask for at Bellagio</a>
+        </article>
+        <article class="card">
+          <h2>The Venetian, Las Vegas</h2>
+          <p>A Palazzo Premium King guarantees a Strip or pool view. A Venetian Luxury King does not name a view.</p>
+          <a class="card-link" href="/best-rooms/venetian-las-vegas/">Which room to ask for at The Venetian</a>
+        </article>
+        <article class="card">
+          <h2>Disney's Polynesian Village Resort</h2>
+          <p>Theme Park View names Magic Kingdom and the lagoon. Standard Lagoon View says pool or marina.</p>
+          <a class="card-link" href="/best-rooms/disney-polynesian-village-resort/">Which room at Disney's Polynesian</a>
+        </article>
       </div>
-      <p><a href="/best-rooms/">All room guides</a></p>
+      <p><a href="/best-rooms/">All room guides</a> · <a href="/guides/ocean-view-vs-oceanfront/">Ocean view vs oceanfront</a> · <a href="/guides/how-to-ask-for-a-hotel-room/">How to ask for a hotel room</a></p>
 
 
       <p class="section-label">What we do</p>
@@ -209,27 +238,24 @@
 
       <p class="section-label">Trip guides</p>
       <div class="content-block">
-        <p>Event and holiday hotel guides stay updated through the season:</p>
+        <p>Upcoming dates first. Past 2026 holiday pages stay online as dated records.</p>
         <ul>
-          <li><a href="/super-bowl-lxi-2027-hotels/">Super Bowl LXI 2027 hotels in Los Angeles</a></li>
-          <li><a href="/travel-tuesday-2026/">Travel Tuesday 2026 hotel deals tracker</a></li>
-          <li><a href="/travel/thanksgiving-2026/">Thanksgiving 2026 travel</a></li>
-          <li><a href="/travel/rockefeller-tree-lighting-2026/">Rockefeller Center tree lighting 2026</a></li>
-          <li><a href="/travel/christmas-travel-2026/">Christmas travel 2026</a></li>
-          <li><a href="/travel/winter-classic-2027-salt-lake-city/">Winter Classic 2027 in Salt Lake City</a></li>
-          <li><a href="/travel/mlk-weekend-2027/">MLK weekend 2027</a></li>
+          <li><a href="/travel/winter-classic-2027-salt-lake-city/">Winter Classic 2027 in Salt Lake City</a>, Thursday 31 December 2026</li>
+          <li><a href="/travel/christmas-travel-2026/">Christmas travel 2026 into New Year 2027</a>. Christmas Day has passed. New Year's Day is Friday 1 January 2027.</li>
+          <li><a href="/travel/mlk-weekend-2027/">MLK weekend 2027</a>, Monday 18 January 2027</li>
+          <li><a href="/super-bowl-lxi-2027-hotels/">Super Bowl LXI 2027 hotels in Los Angeles</a>, Sunday 14 February 2027</li>
           <li><a href="/travel/valentines-weekend-los-angeles-2027/">Valentine's weekend in Los Angeles 2027</a></li>
           <li><a href="/travel/spring-break-2027/">Spring break 2027</a></li>
-          <li><a href="/travel/epic-pass-deadlines-2026/">Epic Pass deadlines 2026</a></li>
           <li><a href="/travel/ryder-cup-2027-adare-manor/">Ryder Cup 2027 at Adare Manor</a></li>
         </ul>
+        <p>Past dates: <a href="/travel/thanksgiving-2026/">Thanksgiving 2026</a>, <a href="/travel-tuesday-2026/">Travel Tuesday 2026</a>, <a href="/travel/rockefeller-tree-lighting-2026/">Rockefeller Center tree lighting 2026</a>, and <a href="/travel/epic-pass-deadlines-2026/">Epic Pass deadlines 2026</a>. The Rockefeller tree remains on view through 9 January 2027.</p>
         <p><a href="/travel/">All trip guides</a></p>
       </div>
 
       <p class="section-label">A sense of the stay</p>
       <section class="feature-split" aria-label="Suite outlook">
         <figure>
-          <img src="/assets/img/suite-city-view.webp" width="1280" height="853" alt="Illustrative photograph of hotel bedroom windows, not a hotel reviewed on this site." loading="lazy" decoding="async">
+          <img src="/assets/img/suite-city-view.webp" srcset="/assets/img/suite-city-view-800.webp 800w, /assets/img/suite-city-view.webp 1280w" sizes="(max-width: 840px) 100vw, 800px" width="1280" height="853" alt="Illustrative photograph of hotel bedroom windows, not a hotel reviewed on this site." loading="lazy" decoding="async">
           <figcaption>Illustrative photograph of hotel bedroom windows. Not a hotel reviewed on this site. Photograph by Markus Spiske, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license">CC0 1.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Hotel_bedroom_windows_(Unsplash).jpg">Wikimedia Commons</a>. Resized from the original. Retrieved 27 October 2026. <a href="/image-policy/">Image policy</a>.</figcaption>
         </figure>
         <div class="feature-copy">
@@ -240,7 +266,7 @@
       </section>
       <section class="feature-split reverse" aria-label="Rooftop pool">
         <figure>
-          <img src="/assets/img/rooftop-pool.webp" width="1280" height="855" alt="Illustrative photograph of a swimming pool and deck chairs, not a hotel reviewed on this site." loading="lazy" decoding="async">
+          <img src="/assets/img/rooftop-pool.webp" srcset="/assets/img/rooftop-pool-800.webp 800w, /assets/img/rooftop-pool.webp 1280w" sizes="(max-width: 840px) 100vw, 800px" width="1280" height="855" alt="Illustrative photograph of a swimming pool and deck chairs, not a hotel reviewed on this site." loading="lazy" decoding="async">
           <figcaption>Illustrative photograph of a swimming pool and deck chairs. Not a hotel reviewed on this site. Photograph by Tim Gouw, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license">CC0 1.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Drone_pool_and_deck_chairs_(Unsplash).jpg">Wikimedia Commons</a>. Resized from the original. Retrieved 27 October 2026. <a href="/image-policy/">Image policy</a>.</figcaption>
         </figure>
         <div class="feature-copy">
@@ -251,7 +277,7 @@
       </section>
       <section class="feature-split" aria-label="Breakfast table">
         <figure>
-          <img src="/assets/img/breakfast.webp" width="1280" height="853" alt="Illustrative photograph of a breakfast table, not a hotel reviewed on this site." loading="lazy" decoding="async">
+          <img src="/assets/img/breakfast.webp" srcset="/assets/img/breakfast-800.webp 800w, /assets/img/breakfast.webp 1280w" sizes="(max-width: 840px) 100vw, 800px" width="1280" height="853" alt="Illustrative photograph of a breakfast table, not a hotel reviewed on this site." loading="lazy" decoding="async">
           <figcaption>Illustrative photograph of a breakfast table. Not a hotel reviewed on this site. Photograph by Nirzar Pangarkar, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license">CC0 1.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Fruity_breakfast_(Unsplash).jpg">Wikimedia Commons</a>. Resized from the original. Retrieved 27 October 2026. <a href="/image-policy/">Image policy</a>.</figcaption>
         </figure>
         <div class="feature-copy">
@@ -368,7 +394,7 @@
         </article>
         <article class="card">
           <h3>Holiday and event travel</h3>
-          <p>Thanksgiving 2026, Christmas travel 2026, spring break 2027, and the Ryder Cup at Adare Manor.</p>
+          <p>Winter Classic 2027, MLK weekend, Super Bowl LXI, spring break 2027, and the Ryder Cup at Adare Manor.</p>
           <a class="card-link" href="/travel/">Travel guides →</a>
         </article>
         <article class="card">
@@ -377,7 +403,7 @@
           <a class="card-link" href="/contact/">Contact →</a>
         </article>
       </div>
-      <p style="margin-top:1rem;">Direct guides: <a href="/travel/thanksgiving-2026/">best days to fly Thanksgiving 2026</a>, <a href="/travel/christmas-travel-2026/">Christmas travel 2026</a>, <a href="/travel/spring-break-2027/">spring break 2027 luxury destinations</a>, and <a href="/travel/ryder-cup-2027-adare-manor/">Ryder Cup 2027 Adare Manor hotels</a>.</p>
+      <p style="margin-top:1rem;">Direct guides: <a href="/guides/ocean-view-vs-oceanfront/">ocean view vs oceanfront</a>, <a href="/guides/how-to-ask-for-a-hotel-room/">how to ask for a hotel room</a>, <a href="/travel/winter-classic-2027-salt-lake-city/">Winter Classic 2027</a>, <a href="/travel/spring-break-2027/">spring break 2027 luxury destinations</a>, and <a href="/travel/ryder-cup-2027-adare-manor/">Ryder Cup 2027 Adare Manor hotels</a>.</p>
 
       <section class="faq" id="faq" aria-labelledby="home-faq-title">
         <h2 id="home-faq-title">Questions about Noravelle Stays</h2>
@@ -463,7 +489,6 @@
   <script src="/js/affiliates.js"></script>
   <script src="/js/main.js" defer></script>
   <script src="/js/cities.js"></script>
-  <script src="/js/main.js"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1fc79716b7fa4e20ad2ef5e5ef47266e"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
