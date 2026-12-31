@@ -3,6 +3,41 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Google tag (gtag.js) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'analytics_storage': 'denied',
+    'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],
+    'wait_for_update': 500
+  });
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'analytics_storage': 'granted'
+  });
+  try {
+    var storedConsent = localStorage.getItem('mtm-analytics-consent');
+    if (storedConsent === 'denied') {
+      gtag('consent', 'update', { 'analytics_storage': 'denied', 'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied' });
+    } else if (storedConsent === 'granted') {
+      gtag('consent', 'update', { 'analytics_storage': 'granted', 'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted' });
+    }
+  } catch (e) {}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YRJCXW4XNK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YRJCXW4XNK');
+</script>
   <title>New York vs Miami Luxury Hotels: How to Compare and Book Suites | Noravelle Stays</title>
   <meta name="description" content="Comparing luxury hotels in New York and Miami? Neighborhoods, suite types, seasons and how to book direct, with verified picks and official hotel links.">
   <link rel="canonical" href="https://noravellestays.com/guides/new-york-vs-miami-luxury-hotels/">
@@ -87,30 +122,9 @@
   ]
 }
 </script>
-<!-- Google tag (gtag.js) -->
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('consent', 'default', {
-    'analytics_storage': 'denied',
-    'ad_storage': 'denied',
-    'ad_user_data': 'denied',
-    'ad_personalization': 'denied'
-  });
-  try {
-    if (localStorage.getItem('mtm-analytics-consent') === 'granted') {
-      gtag('consent', 'update', { 'analytics_storage': 'granted' });
-    }
-  } catch (e) {}
-</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YRJCXW4XNK"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-YRJCXW4XNK');
-</script>
-<script src="/js/consent.js" defer></script>
+<script src="/js/consent.js?v=ads1228" defer></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5681559774142917" crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-5681559774142917">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -144,7 +158,7 @@
       <p class="byline">By Noravelle Stays Editorial. Last updated 27 October 2026.</p>
       <p class="lede">Choose New York when the trip is neighborhoods you can walk, a park, and a suite with a separate living room. Choose Miami when the morning has to be the Atlantic, and accept a causeway if you sleep in Brickell or Surfside. Book the suite on the official hotel site, and confirm the view and the floor in writing.</p>
       <figure class="section-figure">
-        <img src="/assets/img/suite-city-view.webp" width="1280" height="853" alt="Illustrative photograph of hotel bedroom windows, not a hotel reviewed on this site." loading="eager" decoding="async">
+        <img src="/assets/img/suite-city-view.webp" srcset="/assets/img/suite-city-view-800.webp 800w, /assets/img/suite-city-view.webp 1280w" sizes="(max-width: 840px) 100vw, 800px" width="1280" height="853" alt="Illustrative photograph of hotel bedroom windows, not a hotel reviewed on this site." loading="eager" decoding="async">
         <figcaption>Illustrative photograph of hotel bedroom windows. Not a hotel reviewed on this site. Photograph by Markus Spiske, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license">CC0 1.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Hotel_bedroom_windows_(Unsplash).jpg">Wikimedia Commons</a>. Resized from the original. Retrieved 27 October 2026. <a href="/image-policy/">Image policy</a>.</figcaption>
       </figure>
       <aside class="disclaimer-box" role="note"><p><em>Editorial guidance only. We do not sell lodging, collect payment, or act as merchant of record. Hotels named here do not endorse us. Verify the room on the official site. See our <a href="/disclaimer/">Disclaimer</a>.</em></p></aside>
