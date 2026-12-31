@@ -120,3 +120,10 @@
 - [Early check-in and late checkout](https://noravellestays.com/guides/early-check-in-and-late-checkout/): Hotel timing, fees, and request tips for US stays, with late checkout terms for Marriott, Hilton, Hyatt and IHG. Updated 25 Dec 2026.
 
 - [Hotel room types and named views data (CSV, cite as Noravelle Stays)](https://noravellestays.com/best-rooms/data/)
+
+## Covered 31 Dec 2026 (Step 2 SEO)
+- https://noravellestays.com/best-rooms/windsor-court-new-orleans/ | UPGRADE (location, airport drive via OSM/OSRM, things to do from hotel New Orleans page)
+- https://noravellestays.com/hotels/nashville/ | REFRESH (title Hotels Compared by Area, direct answer, distinct from where-to-stay guide)
+- https://noravellestays.com/travel/epic-pass-deadlines-2026/ | REFRESH (official off sale recheck 31 Dec 2026, CTR title)
+- https://noravellestays.com/guides/new-york-vs-miami-luxury-hotels/ | UPGRADE (CTR title, direct answer, related reads)
+- https://noravellestays.com/guides/early-check-in-and-late-checkout/ | UPGRADE (CTR title, direct answer, Nashville hotels link)
