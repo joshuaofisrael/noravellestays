@@ -16,11 +16,11 @@
 - [Columbus hotels](https://noravellestays.com/hotels/columbus/): Short North boutiques, downtown towers, and Easton area hotels, with official website links.
 - [Denver hotels](https://noravellestays.com/hotels/denver/): LoDo, Union Station, Cherry Creek, RiNo, the Golden Triangle, and the Theatre District, with nine official website links. Updated 20 Oct 2026.
 - [Jacksonville hotels](https://noravellestays.com/hotels/jacksonville/): Ponte Vedra Beach, TPC Sawgrass, Atlantic Beach, Amelia Island, downtown, and LaVilla, with official website links. Players homepage rechecked 20 Nov 2026 (9 to 14 March 2027). Hyatt room table still unpublished.
-- [Kansas City hotels](https://noravellestays.com/hotels/kansas-city/): Best hotels in Kansas City for 2026, with the Country Club Plaza, the Crossroads, and Power and Light, and nine official website links. Updated 25 Dec 2026.
+- [Kansas City hotels](https://noravellestays.com/hotels/kansas-city/): Best hotels in Kansas City for 2026, with the Country Club Plaza, the Crossroads, and Power and Light, and nine official website links. Updated 25 Oct 2026.
 - [Miami hotels](https://noravellestays.com/hotels/miami/): South Beach, Mid Beach, Surfside, Brickell, Coconut Grove, Coral Gables, and Key Biscayne, with official website links. Which room to ask for at Faena, The Setai, and Four Seasons Hotel Miami, from each hotel's room pages, checked 21 Nov 2026.
 - [Nashville hotels](https://noravellestays.com/hotels/nashville/): Best hotels in Nashville for 2026, including luxury downtown stays, a boutique hotel near the Gulch, and Germantown as a dinner outing, with 13 official website links. Updated 24 Oct 2026.
 - [New Orleans hotels](https://noravellestays.com/hotels/new-orleans/): Best luxury hotels in New Orleans for 2026, including French Quarter courtyards, the Warehouse District, and the Garden District, with official website links. Updated 23 Oct 2026.
-- [Raleigh hotels](https://noravellestays.com/hotels/raleigh/): Best hotels in Raleigh for 2026, with downtown, Glenwood South, the Warehouse District, North Hills, and a Cary spa, and nine official website links. Updated 25 Dec 2026.
+- [Raleigh hotels](https://noravellestays.com/hotels/raleigh/): Best hotels in Raleigh for 2026, with downtown, Glenwood South, the Warehouse District, North Hills, and a Cary spa, and nine official website links. Updated 25 Oct 2026.
 - [San Antonio hotels](https://noravellestays.com/hotels/san-antonio/): Best hotels in San Antonio for 2026, with the River Walk, the Pearl District, and King William, and nine official website links. Updated 24 Oct 2026.
 - [Savannah hotels](https://noravellestays.com/hotels/savannah/): Historic District squares, riverfront hotels, and calmer South Historic edges, with official website links. Parade note updated 21 Nov 2026: the next St. Patrick's Day is Wednesday 17 March 2027. Fee figures remain those read 15 Oct 2026.
 - [Tampa hotels](https://noravellestays.com/hotels/tampa/): Water Street, Hyde Park, Ybor City, and downtown picks, with official website links.
@@ -36,6 +36,7 @@
 ## Destination guides
 
 - [Destinations](https://noravellestays.com/destinations/): Hub for luxury and boutique US stay destinations, with links to official hotel sites.
+- [US destinations](https://noravellestays.com/destinations/us/): Index of US city hubs with links to hotels and guides. Checked 21 Nov 2026. Los Angeles and Beverly Hills have hotel guides and no hub.
 - [Austin](https://noravellestays.com/destinations/us/austin/): South Congress and downtown Austin links for hotels, guides, and planning.
 - [Charleston](https://noravellestays.com/destinations/us/charleston/): Historic District and Mount Pleasant links for hotels, guides, and planning.
 - [Denver](https://noravellestays.com/destinations/us/denver/): LoDo, Cherry Creek, and RiNo links for hotels and guides.
@@ -44,12 +45,6 @@
 - [Flights to Nashville](https://noravellestays.com/flights/to/nashville/): BNA has no downtown train. WeGo Route 18 and the Ground Transportation Center, then a city hotel or an airport shuttle hotel. Updated 20 Nov 2026.
 - [Tampa](https://noravellestays.com/destinations/us/tampa/): Downtown waterfront, Hyde Park, and bay area links for hotels and planning.
 - [Jacksonville](https://noravellestays.com/destinations/us/jacksonville/): Pick a shore first. Ponte Vedra, Amelia Island, Atlantic Beach, and downtown, plus the Ponte Vedra room guide. Rechecked 20 Nov 2026.
-
-## Room decisions
-
-- [What a hotel view label means](https://noravellestays.com/guides/what-hotel-view-labels-mean/): Fountain View, guaranteed Strip or pool, oceanfront versus beachside, theme park versus lagoon. From each hotel's own pages. Added 9 December 2026.
-- [How to ask for a quiet hotel room](https://noravellestays.com/guides/how-to-ask-for-a-quiet-hotel-room/): Named floors when the hotel prints them, and a narrower request when it does not.
-- [King, two queens, or a connecting door](https://noravellestays.com/guides/king-two-queens-or-connecting-rooms/): Sofa beds, day beds, occupancy, and connecting rooms the hotel actually lists.
 
 ## Where to stay guides
 
@@ -84,13 +79,9 @@
 - [Best days to fly Thanksgiving 2026](https://noravellestays.com/travel/thanksgiving-2026/): Expected peak days for flying and driving, book by guidance, and luxury hotel angles in cities the site covers. Last updated 27 Oct 2026.
 - [Christmas travel 2026](https://noravellestays.com/travel/christmas-travel-2026/): Christmas Day and New Year's Day timing, festive stays, New Year's Eve neighborhood ideas, and a link to the Winter Classic guide.
 - [Rockefeller tree lighting 2026](https://noravellestays.com/travel/rockefeller-tree-lighting-2026/): The tree is lit Wednesday 2 December 2026, from 7 to 10 p.m. ET. Lighting night, hotels a short walk from Rockefeller Center, a 3 night December shape, and the best week to visit. Facts checked on rockefellercenter.com and NBC. Updated 27 Oct 2026.
-- [Epic Pass deadlines and luxury ski hotels, 2026 to 2027](https://noravellestays.com/travel/epic-pass-deadlines-2026/): Official epicpass.com pages read 7 Dec 2026 say 2026 to 2027 Epic Passes are off sale. The last day to buy was 6 December 2026. Adult Epic Pass last listed at $1,245 per the 16 November 2026 Vail Resorts release. Mountain Collective adult pass $759 as of 19 Nov 2026. Ikon deadlines, resort opening days, and verified ski in, ski out hotels. No invented rates.
+- [Epic Pass deadlines and luxury ski hotels, 2026 to 2027](https://noravellestays.com/travel/epic-pass-deadlines-2026/): Official last day to buy is 6 December 2026. Adult Epic Pass $1,245 per the 16 November 2026 Vail Resorts release, rechecked 19 Nov 2026. Mountain Collective adult pass $759 as of 19 Nov 2026. Confirm the live Epic price on epicpass.com. Ikon deadlines, resort opening days, and verified ski in, ski out hotels. No invented rates.
 - [Winter Classic 2027 in Salt Lake City](https://noravellestays.com/travel/winter-classic-2027-salt-lake-city/): Mammoth versus Avalanche at Rice-Eccles Stadium on 31 December 2026, with verified hotels, UTA, and New Year's Eve limits. No resale prices.
 - [MLK weekend 2027](https://noravellestays.com/travel/mlk-weekend-2027/): Monday 18 January 2027 luxury long weekend ideas in cities the site already covers, with book by guidance.
-- [National park reservations 2026](https://noravellestays.com/parks/): Which parks need a reservation in 2026 (Rocky Mountain timed entry 22 May to 18 Oct; none at Yosemite or Glacier), Recreation.gov release times, from NPS pages read 28 Nov 2026.
-- [Yosemite reservations 2026](https://noravellestays.com/parks/yosemite/): No entry reservation in 2026; $35 vehicle fee, $100 non-resident surcharge; campground windows (5 months on the 15th, 14 day and 7 day rolling); lodging 366 days ahead; Half Dome lottery. NPS, read 28 Nov 2026.
-- [Zion National Park permits and shuttle](https://noravellestays.com/parks/zion/): Angels Landing permit needed all year ($6 application, $3 per person); seasonal lottery windows (spring 2027 opens 1 Jan 8 a.m. MT); no shuttle 29 Nov to 25 Dec 2026; $35 vehicle pass, non-US residents +$100. Read 30 Nov 2026.
-- [Rocky Mountain National Park reservations](https://noravellestays.com/parks/rocky-mountain/): Timed entry 22 May to 12 Oct 2026 (Bear Lake Road 5 a.m. to 6 p.m. to 18 Oct), monthly 8 a.m. MDT releases plus 7 p.m. night-before release, $2 fee; $30 1-day vehicle pass; winter camping at Moraine Park. Read 29 Nov 2026.
 - [Spring break 2027 luxury destinations](https://noravellestays.com/travel/spring-break-2027/): An approximate window around Easter Sunday 28 March 2027, with a luxury shortlist and a separate note on party trips.
 - [Ryder Cup 2027 Adare Manor hotels](https://noravellestays.com/travel/ryder-cup-2027-adare-manor/): Official dates, ticket and hospitality channels, Ireland logistics, and lodging cautions. Availability and prices stay on the official sites. Ticket status reread 27 Oct 2026.
 
@@ -98,8 +89,6 @@
 
 - [Best rooms](https://noravellestays.com/best-rooms/): Which room to ask for, only when the hotel's own pages document the rooms.
 - [Disney's Polynesian Village Resort](https://noravellestays.com/best-rooms/disney-polynesian-village-resort/): Theme Park View names Magic Kingdom and Seven Seas Lagoon. Standard Lagoon View says pool or marina. Rates page read 21 Nov 2026 does not name a longhouse.
-- [Fontainebleau Miami Beach](https://noravellestays.com/best-rooms/fontainebleau-miami-beach/): Oceanfront and Ocean View are separate official lines, with published square footage. Rooms list read 25 Nov 2026. The hotel does not publish a floor chart.
-- [Disney's Grand Floridian Resort & Spa](https://noravellestays.com/best-rooms/disney-grand-floridian-resort/): Official travel trade overview names Garden, Pool and Marina views for a typical 448 square foot standard room, and Club Level at the Royal Palm Club. English rates page did not return room text on 25 Nov 2026.
 - [The Windsor Court](https://noravellestays.com/best-rooms/windsor-court-new-orleans/): Deluxe suites, balconies, and Club Level floors at the New Orleans hotel.
 - [Ponte Vedra Inn & Club](https://noravellestays.com/best-rooms/ponte-vedra-inn-and-club/): Oceanfront, beachside, lagoon, and the Penthouse Suite.
 
@@ -117,9 +106,7 @@
 - [Resources](https://noravellestays.com/resources/): Planning notes and the luxury hotel trends brief.
 - [US luxury hotel trends](https://noravellestays.com/resources/us-luxury-hotel-trends/): A 2026 brief on US luxury and boutique hotel demand, with public sources and no invented rate tables.
 - [Hotel cancellation policies](https://noravellestays.com/guides/hotel-cancellation-policies/): Free-cancel vs prepaid rates and how to read cancel deadlines. Updated 5 Nov 2026.
-- [Early check-in and late checkout](https://noravellestays.com/guides/early-check-in-and-late-checkout/): Hotel timing, fees, and request tips for US stays, with late checkout terms for Marriott, Hilton, Hyatt and IHG. Updated 25 Dec 2026.
-
-- [Hotel room types and named views data (CSV, cite as Noravelle Stays)](https://noravellestays.com/best-rooms/data/)
+- [Early check-in and late checkout](https://noravellestays.com/guides/early-check-in-and-late-checkout/): Hotel timing, fees, and request tips for US stays. Updated 5 Nov 2026.
 
 ## Covered 31 Dec 2026 (Step 2 SEO)
 - https://noravellestays.com/best-rooms/windsor-court-new-orleans/ | UPGRADE (location, airport drive via OSM/OSRM, things to do from hotel New Orleans page)

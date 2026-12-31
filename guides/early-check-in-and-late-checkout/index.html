@@ -3,41 +3,6 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-<!-- Google tag (gtag.js) -->
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('consent', 'default', {
-    'ad_storage': 'denied',
-    'ad_user_data': 'denied',
-    'ad_personalization': 'denied',
-    'analytics_storage': 'denied',
-    'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],
-    'wait_for_update': 500
-  });
-  gtag('consent', 'default', {
-    'ad_storage': 'denied',
-    'ad_user_data': 'denied',
-    'ad_personalization': 'denied',
-    'analytics_storage': 'granted'
-  });
-  try {
-    var storedConsent = localStorage.getItem('mtm-analytics-consent');
-    if (storedConsent === 'denied') {
-      gtag('consent', 'update', { 'analytics_storage': 'denied', 'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied' });
-    } else if (storedConsent === 'granted') {
-      gtag('consent', 'update', { 'analytics_storage': 'granted', 'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted' });
-    }
-  } catch (e) {}
-</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YRJCXW4XNK"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-YRJCXW4XNK');
-</script>
   <title>Early Check In Free or Paid: Hotel Rules | Noravelle Stays</title>
   <meta name="description" content="Early check in and late checkout are usually a request. See Marriott, Hilton, Hyatt and IHG late checkout rules from official program terms.">
   <link rel="canonical" href="https://noravellestays.com/guides/early-check-in-and-late-checkout/">
@@ -87,14 +52,6 @@
           },
           {
             "@type": "Question",
-            "name": "Are there discounts for early check in or late checkout?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No standard discount exists. Extra hours are free when the room is ready or your status covers them, such as the 4 p.m. checkout Marriott Bonvoy promises Platinum members at most hotels. Otherwise it's a fee the hotel sets."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Is early check-in guaranteed?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -122,9 +79,30 @@
     ]
   }
   </script>
-<script src="/js/consent.js?v=ads1228" defer></script>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5681559774142917" crossorigin="anonymous"></script>
-<meta name="google-adsense-account" content="ca-pub-5681559774142917">
+<!-- Google tag (gtag.js) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    'analytics_storage': 'denied',
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied'
+  });
+  try {
+    if (localStorage.getItem('mtm-analytics-consent') === 'granted') {
+      gtag('consent', 'update', { 'analytics_storage': 'granted' });
+    }
+  } catch (e) {}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YRJCXW4XNK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YRJCXW4XNK');
+</script>
+<script src="/js/consent.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -154,15 +132,13 @@
       </ol></nav>
       <h1 class="page-title">Early check in free or paid: hotel rules</h1>
       <p class="byline">By Noravelle Stays Editorial. Last updated 31 December 2026.</p>
-      <p class="note" id="direct-answer"><strong>Direct answer:</strong> Early check in and late checkout are usually a request, not a right. Hotels often say yes for free when the room is ready, and some sell the extra hours as a paid add on. Loyalty status changes the odds. In program terms read 25 December 2026, Marriott Bonvoy promises Platinum Elite and above a 4 p.m. checkout at most hotels, World of Hyatt gives Globalists a 4:00 PM checkout on request, Hilton Honors guarantees Diamond Reserve members 4pm, and IHG One Rewards lists late checkout up to 2 pm, subject to availability, for every tier.</p>
-      <p class="lede"><strong>Early check in means getting your room before the hotel’s published arrival time; late checkout means keeping it past the published departure time.</strong> Neither is automatic. Both depend on housekeeping, occupancy, and sometimes a fee or loyalty perk. Pair timing questions with city pages such as <a href="/hotels/nashville/">Nashville hotels by area</a> when an early flight lands before the published check in hour.</p>
-      <p class="answer-box"><strong>Short answer:</strong> Early check in and late checkout are usually a request, not a right. Hotels often say yes for free when the room is ready or the house isn’t full, and some sell the extra hours as a paid add on. Loyalty status changes the odds. In the program terms we read on 25 December 2026, Marriott Bonvoy promises Platinum Elite members and above a 4 p.m. checkout at most hotels, World of Hyatt gives Globalists a 4:00 PM checkout on request at Hyatt hotels, Hilton Honors guarantees Diamond Reserve members 4pm, and IHG One Rewards lists late checkout up to 2 pm, subject to availability, for every tier. The table below has the tier by tier detail.</p>
-      <p><strong>Is there a discount for either?</strong> Not really. Hotels don't knock money off for arriving early or leaving late. You get the extra hours free when a room happens to be ready, when the desk is quiet enough to say yes, or when your loyalty tier promises it. Otherwise it's sold as an add on, usually a flat fee or part of a night's rate, and the price is whatever that hotel sets.</p>
+      <p class="note" id="direct-answer"><strong>Direct answer:</strong> Early check in and late checkout are usually a request, not a right. Hotels often say yes for free when the room is ready, and some sell the extra hours as a paid add on. Loyalty status changes the odds. Pair timing questions with city pages such as <a href="/hotels/nashville/">Nashville hotels by area</a> when an early flight lands before the published check in hour.</p>
+      <p class="lede"><strong>Early check-in means getting your room before the hotel’s published arrival time; late checkout means keeping it past the published departure time.</strong> Neither is automatic. Both depend on housekeeping, occupancy, and sometimes a fee or loyalty perk.</p>
       <aside class="disclaimer-box" role="note"><p><em>Editorial guidance only. We do not sell lodging, collect payment, or act as merchant of record. House rules change. Confirm times and fees with the hotel before travel. See our <a href="/disclaimer/">Disclaimer</a> and <a href="/affiliate-disclosure/">Affiliate Disclosure</a>.</em></p></aside>
 
       <figure class="section-figure">
-        <img src="/assets/img/ai-early-checkin-nightstand.webp" srcset="/assets/img/ai-early-checkin-nightstand-800.webp 800w, /assets/img/ai-early-checkin-nightstand.webp 1280w" sizes="(max-width: 840px) 100vw, 800px" width="1280" height="720" alt="AI generated image of a hotel nightstand with a do-not-disturb hanger and clock" loading="eager" decoding="async">
-        <figcaption>Not a photograph of a real booking or a named hotel. <a href="/image-policy/">Source</a>.</figcaption>
+        <img src="/assets/img/ai-early-checkin-nightstand.webp" width="1280" height="720" alt="AI generated image of a hotel nightstand with a do-not-disturb hanger and clock" loading="eager" decoding="async">
+        <figcaption>AI generated illustrative image created for Noravelle Stays. Not a photograph of a real booking or a named hotel. <a href="/image-policy/">Image policy</a>.</figcaption>
       </figure>
 
       <div class="content-block">
@@ -179,34 +155,8 @@
         <p>On busy festival or wedding weekends in cities such as <a href="/guides/where-to-stay-in-charleston/">Charleston</a> or <a href="/guides/where-to-stay-in-nashville/">Nashville</a>, rooms turn later. Plan lunch or a museum stop after an early flight instead of assuming a noon key.</p>
 
         <h2>Late checkout: fees and free hours</h2>
-        <p>Late checkout may be complimentary for a short window, included for elites, or sold as a half-day or percentage of the rate. Ask for the fee in writing (email or folio note) before you miss the standard time. Walking out late without approval can add a surprise charge. If your flight could slip, read our <a href="/guides/hotel-cancellation-policies/">hotel cancellation policies</a> guide too, since a late arrival can matter more than a late departure.</p>
+        <p>Late checkout may be complimentary for a short window, included for elites, or sold as a half-day or percentage of the rate. Ask for the fee in writing (email or folio note) before you miss the standard time. Walking out late without approval can add a surprise charge. Pair timing decisions with cancel flexibility—see <a href="/guides/hotel-cancellation-policies/">hotel cancellation policies</a>—when flights slip.</p>
         <p>Mandatory resort or destination fees are separate from checkout timing; they usually still apply for each night billed. Background: <a href="/guides/what-are-hotel-resort-fees/">what are hotel resort fees</a> and FTC materials on fee transparency such as the <a href="https://www.ftc.gov/news-events/news/press-releases/2023/10/ftc-proposes-rule-ban-junk-fees" rel="noopener noreferrer" target="_blank">October 2023 junk fees proposal</a>.</p>
-
-        <h2>What Marriott Bonvoy status actually gets you</h2>
-        <p>Marriott writes its timing perks into the <a href="https://www.marriott.com/loyalty/terms/default.mi" rel="noopener noreferrer" target="_blank">Bonvoy program rules</a> more precisely than most chains, so it makes a good benchmark for what "elite late checkout" means in practice. Here is what the rules said when we read them again on 25 December 2026.</p>
-        <div class="table-wrap"><table>
-          <thead><tr><th scope="col">Tier</th><th scope="col">Late checkout</th><th scope="col">Promised?</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">Silver Elite</th><td>Priority late checkout with no set time. You call the front desk the morning you leave and tell them when you plan to go.</td><td>No, based on availability</td></tr>
-            <tr><th scope="row">Gold Elite</th><td>Up to 2 p.m., again by calling the desk that morning.</td><td>No, based on availability</td></tr>
-            <tr><th scope="row">Platinum Elite and up</th><td>Up to 4 p.m. You can ask when you book, at check in, in the app or any time during the stay.</td><td>Yes at most hotels. At resort and convention hotels, Design Hotels and StudioRes it is only based on availability.</td></tr>
-            <tr><th scope="row">Ambassador Elite</th><td>Your24: you pick a check in time and keep the room until that same hour on departure day.</td><td>Subject to availability. Ask Ambassador Service before 3 p.m. hotel time, two days before arrival.</td></tr>
-          </tbody>
-        </table></div>
-        <p>Two things stand out. Early check in isn't a promised perk at any regular tier; the only arrival time benefit in the rules is Your24, which belongs to Ambassador members. And the 4 p.m. promise has exceptions that matter on leisure trips, because resort hotels are exactly where you'd want it. Apartments by Marriott Bonvoy runs its own version: Platinum and above are guaranteed 2 p.m. and can ask for 4 p.m. A few properties sit outside the 2 p.m. benefit altogether, including Marriott Vacation Club and Ritz-Carlton Reserve.</p>
-        <h2>Hilton, Hyatt and IHG: late checkout and early check in by program</h2>
-        <p>On 25 December 2026 we read the official terms for the other three big programs, so the gap we left on 15 December is now filled. Each program words its perk differently, and the differences matter. Hyatt ties its late checkout to a request and carves out resorts. Hilton’s terms make late checkout a request for everyone except its top tier. IHG lists the same 2 pm late checkout for every tier, including members with no elite status.</p>
-        <div class="table-wrap"><table>
-          <caption>Late checkout and early check in terms by hotel program, from official program pages read 25 December 2026.</caption>
-          <thead><tr><th scope="col">Program</th><th scope="col">Late checkout</th><th scope="col">Early check in</th><th scope="col">Main limits</th></tr></thead>
-          <tbody>
-            <tr><th scope="row"><a href="https://www.marriott.com/loyalty/terms/default.mi" rel="noopener noreferrer" target="_blank">Marriott Bonvoy</a></th><td>Silver: priority late checkout, no set time. Gold: up to 2 p.m. Platinum and above: up to 4 p.m. Ambassador: Your24.</td><td>No promised early check in for regular tiers. Ambassador members may also receive an early check in, based on availability.</td><td>Silver and Gold are based on availability. The Platinum 4 p.m. benefit is guaranteed except at resort and convention hotels, Design Hotels and StudioRes, where it depends on availability.</td></tr>
-            <tr><th scope="row"><a href="https://www.hilton.com/en/hilton-honors/terms/" rel="noopener noreferrer" target="_blank">Hilton Honors</a></th><td>For all members except Diamond Reserve Elite, late checkout must be requested and is subject to availability. Diamond Reserve Elite members receive guaranteed 4pm late check out on qualifying stays.</td><td>The terms we read don’t list an early check in benefit by tier.</td><td>The Diamond Reserve guarantee applies only when the member is the guest of record, and to one room. Certain partner accommodations are excluded.</td></tr>
-            <tr><th scope="row"><a href="https://www.hyatt.com/help/terms/world-of-hyatt" rel="noopener noreferrer" target="_blank">World of Hyatt</a></th><td>Upon request, Discoverists and Explorists receive a 2:00 PM late checkout at Hyatt hotels. Upon request, Globalists receive a 4:00 PM late checkout.</td><td>The terms we read don’t list an early check in benefit by tier.</td><td>Subject to availability at hotels with a casino, Hyatt resorts, and Destination by Hyatt Residences. Not offered at Hyatt Vacation Club properties.</td></tr>
-            <tr><th scope="row"><a href="https://www.ihg.com/onerewards/content/us/en/tier-benefits" rel="noopener noreferrer" target="_blank">IHG One Rewards</a></th><td>Late check out up to 2PM, subject to availability, listed for Club members and Silver, Gold, Platinum and Diamond Elite.</td><td>Early check in, subject to availability, is listed for Platinum Elite and Diamond Elite only.</td><td>IHG describes the late checkout as an extension “if the room is available,” and early check in as a request where the hotel will “do our best.”</td></tr>
-          </tbody>
-        </table></div>
-        <p>A few practical readings. If you’re a Hyatt Discoverist or Explorist, the 2:00 PM checkout is written as something you receive on request at Hyatt hotels, which is firmer than Hilton’s “subject to availability” wording for most members, but it still falls away at resorts unless the resort can accommodate it. If you’re chasing an early arrival, IHG is the only one of these four programs whose published tier chart lists early check in as a tier benefit, and even there it’s subject to availability. None of these terms mention a fee for members who don’t qualify, so if status doesn’t cover you, ask the hotel what it charges before you plan around a late departure. For how room types and views are described once you’re in, see <a href="/guides/what-hotel-view-labels-mean/">what hotel view labels mean</a>, and for bed setups, <a href="/guides/king-two-queens-or-connecting-rooms/">king, two queens or connecting rooms</a>.</p>
 
         <h2>Planning tips for luxury and boutique stays</h2>
         <ol>
@@ -220,9 +170,7 @@
         <div class="faq" style="margin-top:1.5rem;">
           <h2>Check-in and checkout FAQ</h2>
           <h3>What time is standard hotel check-in in the US?</h3>
-          <p>Often around 3:00 or 4:00 p.m., with checkout near 11:00 a.m. or noon. Confirm on your reservation.</p>
-          <h3>Are there discounts for early check in or late checkout?</h3>
-          <p>No standard discount exists. Extra hours are free when the room is ready or your status covers them, such as the 4 p.m. checkout Marriott Bonvoy promises Platinum members at most hotels. Otherwise it's a fee the hotel sets.</p>
+          <p>Often around 3:00–4:00 p.m., with checkout near 11:00 a.m. or noon. Confirm on your reservation.</p>
           <h3>Is early check-in guaranteed?</h3>
           <p>Usually not unless you buy a guarantee or the hotel confirms in writing. Occupancy and housekeeping decide.</p>
           <h3>How much does late checkout cost?</h3>
@@ -243,19 +191,15 @@
         <div class="related-reads" aria-label="Related guides">
           <h2>Related reads</h2>
           <div class="related-reads-grid">
-            <a class="related-read" href="/guides/hotel-cancellation-policies/"><img src="/assets/img/ai-hotel-cancellation-desk.webp" srcset="/assets/img/ai-hotel-cancellation-desk-800.webp 800w, /assets/img/ai-hotel-cancellation-desk.webp 1280w" sizes="(max-width: 840px) 100vw, 800px" width="640" height="360" alt="" loading="lazy" decoding="async"><span>Hotel cancellation policies</span></a> <a href="/image-policy/" class="image-policy-link">Image policy</a>
-            <a class="related-read" href="/guides/what-are-hotel-resort-fees/"><img src="/assets/img/ai-hotel-resort-fee-desk.webp" srcset="/assets/img/ai-hotel-resort-fee-desk-800.webp 800w, /assets/img/ai-hotel-resort-fee-desk.webp 1280w" sizes="(max-width: 840px) 100vw, 800px" width="640" height="360" alt="" loading="lazy" decoding="async"><span>Hotel resort fees</span></a> <a href="/image-policy/" class="image-policy-link">Image policy</a>
-            <a class="related-read" href="/guides/boutique-vs-luxury-hotel/"><img src="/assets/img/ai-boutique-hotel-courtyard.webp" srcset="/assets/img/ai-boutique-hotel-courtyard-800.webp 800w, /assets/img/ai-boutique-hotel-courtyard.webp 1280w" sizes="(max-width: 840px) 100vw, 800px" width="640" height="360" alt="" loading="lazy" decoding="async"><span>Boutique vs luxury hotel</span></a> <a href="/image-policy/" class="image-policy-link">Image policy</a>
-            <a class="related-read" href="/guides/how-to-ask-for-a-quiet-hotel-room/"><img src="/assets/img/breakfast.webp" srcset="/assets/img/breakfast-800.webp 800w, /assets/img/breakfast.webp 1280w" sizes="(max-width: 840px) 100vw, 800px" width="640" height="360" alt="" loading="lazy" decoding="async"><span>How to ask for a quiet hotel room</span></a> <a href="/image-policy/" class="image-policy-link">Image policy</a>
+            <a class="related-read" href="/guides/hotel-cancellation-policies/"><img src="/assets/img/ai-hotel-cancellation-desk.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><span>Hotel cancellation policies</span></a> <a href="/image-policy/" class="image-policy-link">Image policy</a>
+            <a class="related-read" href="/guides/what-are-hotel-resort-fees/"><img src="/assets/img/ai-hotel-resort-fee-desk.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><span>Hotel resort fees</span></a> <a href="/image-policy/" class="image-policy-link">Image policy</a>
+            <a class="related-read" href="/guides/boutique-vs-luxury-hotel/"><img src="/assets/img/ai-boutique-hotel-courtyard.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><span>Boutique vs luxury hotel</span></a> <a href="/image-policy/" class="image-policy-link">Image policy</a>
+            <a class="related-read" href="/day-plans/"><img src="/assets/img/breakfast.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><span>Day plans</span></a> <a href="/image-policy/" class="image-policy-link">Image policy</a>
           </div>
         </div>
         <div class="sources-box">
           <h2>Sources</h2>
           <ol>
-            <li><a href="https://www.marriott.com/loyalty/terms/default.mi" rel="noopener noreferrer" target="_blank">Marriott Bonvoy program rules, Silver, Gold, Platinum and Ambassador Elite benefits (read 15 Dec 2026, rechecked 25 December 2026)</a></li>
-            <li><a href="https://www.hilton.com/en/hilton-honors/terms/" rel="noopener noreferrer" target="_blank">Hilton Honors terms and conditions, late check out and Diamond Reserve guaranteed 4pm late check out (read 25 December 2026)</a></li>
-            <li><a href="https://www.hyatt.com/help/terms/world-of-hyatt" rel="noopener noreferrer" target="_blank">World of Hyatt terms and conditions, Discoverist, Explorist and Globalist late checkout (read 25 December 2026)</a></li>
-            <li><a href="https://www.ihg.com/onerewards/content/us/en/tier-benefits" rel="noopener noreferrer" target="_blank">IHG One Rewards membership benefits by tier, early check in and late check out (read 25 December 2026)</a></li>
             <li><a href="https://www.ahla.com/about/our-industry" rel="noopener noreferrer" target="_blank">American Hotel and Lodging Association, Our Industry</a></li>
             <li><a href="https://www.ahla.com/2025impact" rel="noopener noreferrer" target="_blank">AHLA, 2025 Economic Impact of the US Hotel Industry</a></li>
             <li><a href="https://www.ftc.gov/news-events/news/press-releases/2023/10/ftc-proposes-rule-ban-junk-fees" rel="noopener noreferrer" target="_blank">U.S. Federal Trade Commission, junk fees rule proposal (Oct. 2023)</a></li>
