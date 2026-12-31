@@ -15,9 +15,9 @@ We recommend **specific hotels** and link to their **official websites** (and tr
 
 ## Nav
 
-Destinations · Hotels · Day plans · Guides · Resources · About · Contact  
+Best rooms · Hotels · Trip guides · Park bookings · Destinations · Day plans · Guides · Resources · About · Contact  
 
-“How we recommend” (`/how-pricing-works/`) lives in the footer (not primary nav).
+“How we recommend” (`/how-pricing-works/`) lives in the footer (not primary nav). Park bookings is `/travel/national-park-reservations/`.
 
 ## Affiliate config
 
