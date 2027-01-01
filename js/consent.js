@@ -18,9 +18,28 @@
     }
   }
 
-  function update(value) {
+  function gpcEnabled() {
+    try {
+      return navigator.globalPrivacyControl === true;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function updateConsent(analyticsValue) {
     if (typeof window.gtag !== "function") return;
-    window.gtag("consent", "update", { analytics_storage: value });
+    window.gtag("consent", "update", {
+      analytics_storage: analyticsValue,
+      ad_storage: "denied",
+      ad_user_data: "denied",
+      ad_personalization: "denied"
+    });
+  }
+
+  function loadGaIfAllowed() {
+    if (typeof window.__NORAVELLE_LOAD_GA === "function") {
+      window.__NORAVELLE_LOAD_GA();
+    }
   }
 
   function gaCookieNames() {
@@ -59,9 +78,28 @@
     if (existing && existing.parentNode) existing.parentNode.removeChild(existing);
   }
 
+  function grant() {
+    if (gpcEnabled()) {
+      deny();
+      return;
+    }
+    write("granted");
+    updateConsent("granted");
+    loadGaIfAllowed();
+    removeBanner();
+  }
+
+  function deny() {
+    write("denied");
+    updateConsent("denied");
+    deleteGaCookies();
+    removeBanner();
+  }
+
   function insertBanner(moveFocus) {
     removeBanner();
     var choice = read();
+    var gpc = gpcEnabled();
 
     var banner = document.createElement("div");
     banner.id = "mtm-consent";
@@ -72,7 +110,13 @@
 
     var text = document.createElement("p");
     text.id = "cookie-banner-text";
-    text.textContent = "We use Google Analytics cookies only if you accept. Reject leaves those cookies off. ";
+    if (gpc) {
+      text.textContent =
+        "Global Privacy Control is on in this browser, so analytics stays off. Advertising storage stays denied. ";
+    } else {
+      text.textContent =
+        "We use Google Analytics only if you accept. Reject leaves analytics off. Advertising storage stays denied. ";
+    }
     var privacy = document.createElement("a");
     privacy.href = "/privacy/";
     privacy.textContent = "Privacy";
@@ -85,6 +129,10 @@
     accept.type = "button";
     accept.className = "acc";
     accept.textContent = "Accept";
+    if (gpc) {
+      accept.disabled = true;
+      accept.title = "Disabled while Global Privacy Control is enabled";
+    }
 
     var reject = document.createElement("button");
     reject.type = "button";
@@ -101,26 +149,30 @@
     banner.appendChild(text);
     banner.appendChild(actions);
 
-    accept.addEventListener("click", function () {
-      write("granted");
-      update("granted");
-      removeBanner();
-    });
-
-    reject.addEventListener("click", function () {
-      write("denied");
-      update("denied");
-      deleteGaCookies();
-      removeBanner();
-    });
+    accept.addEventListener("click", grant);
+    reject.addEventListener("click", deny);
 
     document.body.appendChild(banner);
     if (moveFocus) banner.focus();
   }
 
   function boot() {
-    var choice = read();
-    if (choice !== "granted" && choice !== "denied") insertBanner(false);
+    if (gpcEnabled()) {
+      // Treat Global Privacy Control as Reject.
+      write("denied");
+      updateConsent("denied");
+      deleteGaCookies();
+    } else {
+      var choice = read();
+      if (choice === "granted") {
+        updateConsent("granted");
+        loadGaIfAllowed();
+      } else if (choice === "denied") {
+        updateConsent("denied");
+      } else {
+        insertBanner(false);
+      }
+    }
 
     document.addEventListener("click", function (event) {
       var node = event.target;

@@ -59,7 +59,7 @@
       "name": "Do you undercut Expedia\u2019s hotel commission today?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. We do not claim to currently undercut any major OTA\u2019s hotel take. Today Noravelle Stays is an affiliate referral MVP; commissions may come from affiliate programs when links are live."
+        "text": "No. We do not claim to currently undercut any major OTA\u2019s hotel take. Today Noravelle Stays has no live affiliate booking links; affiliate signups were stopped. Commissions apply only if links are later approved and labeled."
       }
     },
     {
@@ -83,7 +83,7 @@
       "name": "Why do CTAs say Compare rates?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Because bookings and final prices live on the hotel site. Soft CTAs set accurate expectations for an affiliate-only MVP."
+        "text": "Because bookings and final prices live on the hotel site. Soft CTAs set accurate expectations while affiliate compare remains closed."
       }
     },
     {
@@ -91,7 +91,7 @@
       "name": "Do you earn money on flight bookings?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Possibly, when flight affiliate links are live (Travelpayouts / Kayak-class or similar). Payouts are often thinner than hotel affiliates. We do not take your payment for tickets."
+        "text": "Not today. Flight affiliate links are not live; signups were stopped. If links are later approved and labeled, payouts are often thinner than hotel affiliates. We do not take your payment for tickets."
       }
     }
   ]
@@ -113,12 +113,32 @@
     }
   } catch (e) {}
 </script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YRJCXW4XNK"></script>
+<!-- GA4 loads only after Accept (see /js/consent.js). Consent Mode defaults remain denied above. -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-YRJCXW4XNK');
+  window.__NORAVELLE_GA_ID = 'G-YRJCXW4XNK';
+  window.__NORAVELLE_LOAD_GA = function () {
+    if (window.__NORAVELLE_GA_LOADED) return;
+    window.__NORAVELLE_GA_LOADED = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + window.__NORAVELLE_GA_ID;
+    s.onload = function () {
+      gtag('js', new Date());
+      gtag('config', window.__NORAVELLE_GA_ID, {
+        send_page_view: true,
+        page_location: location.origin + location.pathname
+      });
+    };
+    document.head.appendChild(s);
+  };
+  try {
+    if (localStorage.getItem('mtm-analytics-consent') === 'granted') {
+      gtag('consent', 'update', { 'analytics_storage': 'granted' });
+      window.__NORAVELLE_LOAD_GA();
+    }
+  } catch (e) {}
 </script>
 <script src="/js/consent.js" defer></script>
 </head>
@@ -150,11 +170,11 @@
         <li><a href="/">Home</a></li><li aria-current="page">How pricing works</li>
       </ol></nav>
       <h1 class="page-title">How we recommend (and how pricing works)</h1>
-      <p class="lede">An honest account of how Noravelle Stays recommends hotels and how affiliate commissions work — without false undercut claims or “cheap hotel” positioning. Primary links on hotel pages go to official hotel websites; affiliate compare slots are optional and not live yet.</p>
-      <aside class="disclaimer-box" role="note"><p><em>Editorial guidance only. We do not sell lodging, collect payment, or act as merchant of record. Prices and availability change — verify on the official site before you book. See our <a href="/disclaimer/">Disclaimer</a> and <a href="/affiliate-disclosure/">Affiliate Disclosure</a>.</em></p></aside>
+      <p class="lede">An honest account of how Noravelle Stays recommends hotels while affiliate compare remains closed — without false undercut claims or “cheap hotel” positioning. Primary links on hotel pages go to official hotel websites. Affiliate program signups were stopped; compare slots are not live.</p>
+      <aside class="disclaimer-box" role="note"><p><em>Editorial guidance only. We do not sell lodging, collect payment, or act as merchant of record. Prices and availability change — verify on the official site before you book. Fee figures on guides are dated snapshots, not live quotes or guarantees. See our <a href="/disclaimer/">Disclaimer</a> and <a href="/affiliate-disclosure/">Affiliate Disclosure</a>.</em></p></aside>
       <div class="content-block">
-        <h2>Today: affiliate referral MVP</h2>
-        <p>Noravelle Stays currently operates as an <strong>affiliate-only</strong> site focused on <strong>boutique and luxury-leaning</strong> US stays (not budget/cheap-hotel positioning). When affiliate links are live, we may earn a commission if you book through them, typically at <strong>no extra cost to you</strong> versus booking the same offer on that site without our link. We do <strong>not</strong> process your card, hold inventory, or issue hotel confirmations.</p>
+        <h2>Today: editorial guides, affiliate compare closed</h2>
+        <p>Noravelle Stays currently publishes editorial stay guides focused on <strong>boutique and luxury-leaning</strong> US stays (not budget/cheap-hotel positioning), with <strong>no live affiliate booking links</strong>. Affiliate program signups were stopped. Compare-rate and compare-flight placeholders stay closed and do not earn a commission today. If links are later approved, they will be labeled and listed on the <a href="/affiliate-disclosure/">Affiliate Disclosure</a>. We do <strong>not</strong> process your card, hold inventory, or issue hotel confirmations.</p>
         <h2>What we do not claim</h2>
         <p>We do <strong>not</strong> claim that Noravelle Stays currently undercuts Expedia’s (or any other major OTA’s) hotel commission take, or that every stay is cheaper because you visited us. Rate differences depend on the booking site, dates, property, and promotions. Always compare and verify on the official site.</p>
         <h2>Future goal: thinner direct hotel commission</h2>
@@ -171,7 +191,7 @@
           <h2>FAQ</h2>
           <details>
             <summary>Do you undercut Expedia’s hotel commission today?</summary>
-            <p>No. We do not claim to currently undercut any major OTA’s hotel take. Today we are an affiliate referral MVP.</p>
+            <p>No. We do not claim to currently undercut any major OTA’s hotel take. Today we have no live affiliate booking links; affiliate signups were stopped.</p>
           </details>
           <details>
             <summary>Do you take my payment for hotel stays?</summary>
@@ -183,7 +203,7 @@
           </details>
           <details>
             <summary>Why do CTAs say Compare rates?</summary>
-            <p>Because bookings and final prices live on the hotel site. Soft CTAs set accurate expectations for an affiliate-only MVP.</p>
+            <p>Because bookings and final prices live on the hotel site. Soft CTAs set accurate expectations while affiliate compare remains closed.</p>
           </details>
         
           <details>
@@ -229,7 +249,7 @@
         </div>
       </div>
       <div class="footer-legal">
-        <p>Informational and affiliate referral only. Bookings, payments, and lodging contracts happen on hotel sites — not on Noravelle Stays. We are not a travel agency seller-of-travel for this MVP and are not party to your hotel contract. Hotels named here do not endorse Noravelle Stays. Prices change — verify on the official hotel site before booking. We do not claim to undercut any major OTA’s commission today. <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate Disclosure</a> · <a href="/how-pricing-works/">How we recommend</a></p>
+        <p>Informational editorial only. Affiliate compare programs are not live. Bookings, payments, and lodging contracts happen on hotel sites — not on Noravelle Stays. We are not a travel agency seller-of-travel for this MVP and are not party to your hotel contract. Hotels named here do not endorse Noravelle Stays. Prices change — verify on the official hotel site before booking. We do not claim to undercut any major OTA’s commission today. <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate Disclosure</a> · <a href="/how-pricing-works/">How we recommend</a></p>
         <p class="footer-meta">Hotel and destination names used for identification only (nominative fair use).</p>
         <p class="footer-operator"><a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate disclosure</a> · <a href="/editorial-policy/">Editorial policy</a> · <a href="/image-policy/">Image policy</a></p>
         <nav class="footer-legal-links" aria-label="Legal">

@@ -76,12 +76,32 @@
     }
   } catch (e) {}
 </script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YRJCXW4XNK"></script>
+<!-- GA4 loads only after Accept (see /js/consent.js). Consent Mode defaults remain denied above. -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-YRJCXW4XNK');
+  window.__NORAVELLE_GA_ID = 'G-YRJCXW4XNK';
+  window.__NORAVELLE_LOAD_GA = function () {
+    if (window.__NORAVELLE_GA_LOADED) return;
+    window.__NORAVELLE_GA_LOADED = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + window.__NORAVELLE_GA_ID;
+    s.onload = function () {
+      gtag('js', new Date());
+      gtag('config', window.__NORAVELLE_GA_ID, {
+        send_page_view: true,
+        page_location: location.origin + location.pathname
+      });
+    };
+    document.head.appendChild(s);
+  };
+  try {
+    if (localStorage.getItem('mtm-analytics-consent') === 'granted') {
+      gtag('consent', 'update', { 'analytics_storage': 'granted' });
+      window.__NORAVELLE_LOAD_GA();
+    }
+  } catch (e) {}
 </script>
 <script src="/js/consent.js" defer></script>
 </head>
@@ -118,7 +138,7 @@
       <aside class="disclaimer-box" role="note"><p><em>Editorial guidance only. We do not sell lodging, collect payment, or act as merchant of record. Prices and availability change — verify on the official site before you book. See our <a href="/disclaimer/">Disclaimer</a> and <a href="/affiliate-disclosure/">Affiliate Disclosure</a>.</em></p></aside>
       <div class="content-block">
         <h2>Frame the weekend as a splurge</h2>
-        <p>Austin’s premium weekend formula is simple: sleep in a design hotel or polished boutique near the dining you care about, protect Friday evening for a strong reservation, and keep Saturday flexible enough for live music or a lake-adjacent afternoon without over-scheduling. Noravelle Stays is hotel-first and affiliate-only — we help you choose luxury neighborhoods, then you compare rates on the official hotel site. We do not claim thinner fees than every OTA today; read <a href="/how-pricing-works/">how pricing works</a> for the honest MVP story.</p>
+        <p>Austin’s premium weekend formula is simple: sleep in a design hotel or polished boutique near the dining you care about, protect Friday evening for a strong reservation, and keep Saturday flexible enough for live music or a lake-adjacent afternoon without over-scheduling. Noravelle Stays is hotel-first with no live affiliate booking links — we help you choose luxury neighborhoods, then you open the official hotel site. We do not claim thinner fees than every OTA today; read <a href="/how-pricing-works/">how pricing works</a> for the honest MVP story.</p>
          <p>SXSW, ACL, and major UT weekends rewrite both airfares into AUS and downtown suite availability. If those dates are fixed, compare early and consider South Congress or East boutique inventory when Rainey premiums spike.</p><h2>Where luxury travelers should sleep</h2>
         <p><strong>Downtown / Rainey:</strong> Best for skyline energy, trail access, and nightlife-forward anniversary trips. Expect noise on peak weekends — request higher floors when you compare properties.</p>
          <p><strong>South Congress (SoCo):</strong> Often the sweet spot for leisure luxury: boutique character, shops, and food with a short ride downtown. Ideal for couples who want design-led rooms without living on a bar street.</p>
@@ -132,7 +152,7 @@
         <div class="cta-box" id="compare">
         <h2>Next step for luxury hotel rates</h2>
         <p>Start with our <a href="/hotels/nashville/#noravelle-picks">hotel picks &amp; official websites</a>. Noravelle Stays does not process payments or confirm reservations.</p>
-        <p class="affiliate-note">We may earn an affiliate commission if you book through an affiliate link — at no extra cost to you. See our <a href="/affiliate-disclosure/">Affiliate Disclosure</a>.</p>
+        <p class="affiliate-note">Affiliate compare programs are not live, so we do not earn a commission from compare slots today. If a live affiliate link is added later, it will be labeled and listed on the Affiliate Disclosure — at no extra cost to you. See our <a href="/affiliate-disclosure/">Affiliate Disclosure</a>.</p>
       </div>
       </div>
     </div>
@@ -170,7 +190,7 @@
         </div>
       </div>
       <div class="footer-legal">
-        <p>Informational and affiliate referral only. Bookings, payments, and lodging contracts happen on hotel sites — not on Noravelle Stays. We are not a travel agency seller-of-travel for this MVP and are not party to your hotel contract. Hotels named here do not endorse Noravelle Stays. Prices change — verify on the official hotel site before booking. We do not claim to undercut any major OTA’s commission today. <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate Disclosure</a> · <a href="/how-pricing-works/">How we recommend</a></p>
+        <p>Informational editorial only. Affiliate compare programs are not live. Bookings, payments, and lodging contracts happen on hotel sites — not on Noravelle Stays. We are not a travel agency seller-of-travel for this MVP and are not party to your hotel contract. Hotels named here do not endorse Noravelle Stays. Prices change — verify on the official hotel site before booking. We do not claim to undercut any major OTA’s commission today. <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate Disclosure</a> · <a href="/how-pricing-works/">How we recommend</a></p>
         <p class="footer-meta">Hotel and destination names used for identification only (nominative fair use).</p>
         <p class="footer-operator"><a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate disclosure</a> · <a href="/editorial-policy/">Editorial policy</a> · <a href="/image-policy/">Image policy</a></p>
         <nav class="footer-legal-links" aria-label="Legal">

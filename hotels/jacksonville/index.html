@@ -214,12 +214,32 @@
     }
   } catch (e) {}
 </script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YRJCXW4XNK"></script>
+<!-- GA4 loads only after Accept (see /js/consent.js). Consent Mode defaults remain denied above. -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-YRJCXW4XNK');
+  window.__NORAVELLE_GA_ID = 'G-YRJCXW4XNK';
+  window.__NORAVELLE_LOAD_GA = function () {
+    if (window.__NORAVELLE_GA_LOADED) return;
+    window.__NORAVELLE_GA_LOADED = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + window.__NORAVELLE_GA_ID;
+    s.onload = function () {
+      gtag('js', new Date());
+      gtag('config', window.__NORAVELLE_GA_ID, {
+        send_page_view: true,
+        page_location: location.origin + location.pathname
+      });
+    };
+    document.head.appendChild(s);
+  };
+  try {
+    if (localStorage.getItem('mtm-analytics-consent') === 'granted') {
+      gtag('consent', 'update', { 'analytics_storage': 'granted' });
+      window.__NORAVELLE_LOAD_GA();
+    }
+  } catch (e) {}
 </script>
 <script src="/js/consent.js" defer></script>
 </head>
@@ -290,8 +310,8 @@
         </ul>
       </aside>
       <figure class="section-figure">
-        <img src="/assets/img/hero-lobby.webp" width="1280" height="720" alt="Illustrative photograph of the lobby at The Fullerton Bay Hotel in Singapore, not a hotel reviewed on this site." loading="lazy" decoding="async">
-        <figcaption>Illustrative photograph of the lobby at The Fullerton Bay Hotel in Singapore. Not a hotel reviewed on this site. Photograph by Basile Morin, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Lobby_hall_with_couches_and_chandelier_at_The_Fullerton_Bay_Hotel_Singapore.jpg">Wikimedia Commons</a>. Resized from the original. Retrieved 27 October 2026. <a href="/image-policy/">Image policy</a>.</figcaption>
+        <img src="/assets/img/suite-city-view.webp" width="1280" height="720" alt="Illustrative photograph of hotel bedroom windows, not a hotel reviewed on this site." loading="lazy" decoding="async">
+        <figcaption>Illustrative photograph of hotel bedroom windows. Not a hotel reviewed on this site. Photograph by Markus Spiske, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license">CC0 1.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Hotel_bedroom_windows_(Unsplash).jpg">Wikimedia Commons</a>. Resized from the original. Retrieved 27 October 2026. <a href="/image-policy/">Image policy</a>.</figcaption>
       </figure>
       <p class="picture-note">Illustrative photograph. Not a hotel reviewed on this site. <a href="/image-policy/">Image policy</a>.</p>
       <div class="content-block">
@@ -555,7 +575,7 @@
               <span>Spring break 2027</span>
             </a>
             <a class="related-read" href="/guides/how-we-pick-luxury-hotels/">
-              <img src="/assets/img/hero-lobby.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+              <img src="/assets/img/suite-city-view.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
               <span>How we pick hotels</span>
             </a>
           </div>
@@ -688,7 +708,7 @@
         </div>
       </div>
       <div class="footer-legal">
-        <p>Informational and affiliate referral only. Bookings, payments, and lodging contracts happen on hotel sites — not on Noravelle Stays. We are not a travel agency seller-of-travel for this MVP and are not party to your hotel contract. Hotels named here do not endorse Noravelle Stays. Prices change — verify on the official hotel site before booking. We do not claim to undercut any major OTA’s commission today. <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate Disclosure</a> · <a href="/how-pricing-works/">How we recommend</a></p>
+        <p>Informational editorial only. Affiliate compare programs are not live. Bookings, payments, and lodging contracts happen on hotel sites — not on Noravelle Stays. We are not a travel agency seller-of-travel for this MVP and are not party to your hotel contract. Hotels named here do not endorse Noravelle Stays. Prices change — verify on the official hotel site before booking. We do not claim to undercut any major OTA’s commission today. <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate Disclosure</a> · <a href="/how-pricing-works/">How we recommend</a></p>
         <p class="footer-meta">Hotel and destination names used for identification only (nominative fair use).</p>
         <p class="footer-operator"><a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate disclosure</a> · <a href="/editorial-policy/">Editorial policy</a> · <a href="/image-policy/">Image policy</a></p>
         <nav class="footer-legal-links" aria-label="Legal">

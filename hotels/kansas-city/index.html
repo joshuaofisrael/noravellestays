@@ -312,12 +312,32 @@
     }
   } catch (e) {}
 </script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YRJCXW4XNK"></script>
+<!-- GA4 loads only after Accept (see /js/consent.js). Consent Mode defaults remain denied above. -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-YRJCXW4XNK');
+  window.__NORAVELLE_GA_ID = 'G-YRJCXW4XNK';
+  window.__NORAVELLE_LOAD_GA = function () {
+    if (window.__NORAVELLE_GA_LOADED) return;
+    window.__NORAVELLE_GA_LOADED = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + window.__NORAVELLE_GA_ID;
+    s.onload = function () {
+      gtag('js', new Date());
+      gtag('config', window.__NORAVELLE_GA_ID, {
+        send_page_view: true,
+        page_location: location.origin + location.pathname
+      });
+    };
+    document.head.appendChild(s);
+  };
+  try {
+    if (localStorage.getItem('mtm-analytics-consent') === 'granted') {
+      gtag('consent', 'update', { 'analytics_storage': 'granted' });
+      window.__NORAVELLE_LOAD_GA();
+    }
+  } catch (e) {}
 </script>
 <script src="/js/consent.js" defer></script>
 </head>
@@ -349,14 +369,14 @@
         <li><a href="/">Home</a></li><li><a href="/hotels/">Hotels</a></li><li aria-current="page">Kansas City luxury hotels</li>
       </ol></nav>
       <h1 class="page-title">Best hotels in Kansas City, Missouri</h1>
-      <p class="byline">By Noravelle Stays Editorial. Last updated 25 Oct 2026.</p>
+      <p class="byline">By Noravelle Stays Editorial. Last updated 25 Oct 2026. Hotel fee figures below were read on 25 Oct 2026 and are not a live quote or guarantee of price or availability.</p>
       <figure class="dayplan-hero">
         <img src="/images/hotels/kansas-city-hero.jpg" width="1280" height="725" alt="Kansas City, Missouri skyline at night. Photograph of the city, not a hotel." loading="eager">
         <figcaption>The Kansas City, Missouri skyline at night. This photograph shows the city, not a hotel. Photograph by Lasse Fuss, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Kansas_City,_MO_skyline_at_night.jpg">Wikimedia Commons</a>. Resized from the original. Retrieved 27 October 2026. <a href="/image-policy/">Image policy</a>.</figcaption>
       </figure>
       <p class="lede">The best hotels in Kansas City in 2026 are a neighborhood decision, and the luxury shortlist starts on the Country Club Plaza, in the Crossroads, and downtown around Power and Light. On the Plaza, open <a href="https://www.thefontainehotel.com/" rel="noopener noreferrer" target="_blank">The Fontaine</a> at 901 West 48th Place, <a href="https://raphaelkc.com/" rel="noopener noreferrer" target="_blank">The Raphael Hotel</a> at 325 Ward Parkway, or <a href="https://www.ihg.com/intercontinental/hotels/us/en/kansas-city/mkcha/hoteldetail" rel="noopener noreferrer" target="_blank">InterContinental Kansas City at the Plaza</a> at 401 Ward Parkway. In the Crossroads, open the <a href="https://crossroadshotelkc.com/" rel="noopener noreferrer" target="_blank">Crossroads Hotel</a> at 2101 Central Street. Downtown, <a href="https://www.hyatt.com/unbound-collection/en-US/mcijd-hotel-kansas-city" rel="noopener noreferrer" target="_blank">Hotel Kansas City</a> at 1228 Baltimore Avenue and <a href="https://www.hilton.com/en/hotels/mkccuqq-hotel-phillips-kansas-city/" rel="noopener noreferrer" target="_blank">Hotel Phillips</a> at 106 West 12th Street sit with Power and Light, and they ask you to protect sleep on a concert night. The <a href="https://www.ambassadorkcmo.com/" rel="noopener noreferrer" target="_blank">Ambassador Hotel</a>, <a href="https://www.hilton.com/en/hotels/mkccnup-hotel-savoy-kansas-city/" rel="noopener noreferrer" target="_blank">Hotel Savoy</a>, and <a href="https://www.marriott.com/en-us/hotels/mciwi-the-westin-kansas-city-at-crown-center/overview/" rel="noopener noreferrer" target="_blank">The Westin Kansas City at Crown Center</a> cover a jazz club, the Library District, and Union Station. Westport and the River Market are real outings, and none of these nine picks sleep there. Choose the neighborhood first. Then open the official hotel site. For a mountain city with a station hotel, compare <a href="/hotels/denver/">Denver luxury hotels</a>. For a shorter Midwest gallery weekend, compare <a href="/hotels/columbus/">Columbus luxury hotels</a>.</p>
       <p><strong>Last updated</strong> 25 Oct 2026.</p>
-      <aside class="disclaimer-box" role="note"><p><em>Editorial guidance only. We do not sell lodging, collect payment, or act as merchant of record. Prices and availability change. Verify on the official hotel site before you book. See our <a href="/disclaimer/">Disclaimer</a> and <a href="/affiliate-disclosure/">Affiliate Disclosure</a>. Prices are indicative and subject to change; confirm on the official site.</em></p></aside>
+      <aside class="disclaimer-box" role="note"><p><em>Editorial guidance only. We do not sell lodging, collect payment, or act as merchant of record. Prices and availability change and are not guaranteed. Fee figures on this page are snapshots as of 25 Oct 2026 unless a sentence names another read date. Verify on the official hotel site before you book. See our <a href="/disclaimer/">Disclaimer</a> and <a href="/affiliate-disclosure/">Affiliate Disclosure</a>.</em></p></aside>
       <aside class="trust-strip" aria-label="Trust notes">
         <ul>
           <li><strong>Independent editorial</strong> Hotels named here do not endorse Noravelle Stays.</li>
@@ -777,7 +797,7 @@
         </div>
       </div>
       <div class="footer-legal">
-        <p>Informational and affiliate referral only. Bookings, payments, and lodging contracts happen on hotel sites — not on Noravelle Stays. We are not a travel agency seller-of-travel for this MVP and are not party to your hotel contract. Hotels named here do not endorse Noravelle Stays. Prices change — verify on the official hotel site before booking. We do not claim to undercut any major OTA’s commission today. <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate Disclosure</a> · <a href="/how-pricing-works/">How we recommend</a></p>
+        <p>Informational editorial only. Affiliate compare programs are not live. Bookings, payments, and lodging contracts happen on hotel sites — not on Noravelle Stays. We are not a travel agency seller-of-travel for this MVP and are not party to your hotel contract. Hotels named here do not endorse Noravelle Stays. Prices change — verify on the official hotel site before booking. We do not claim to undercut any major OTA’s commission today. <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate Disclosure</a> · <a href="/how-pricing-works/">How we recommend</a></p>
         <p class="footer-meta">Hotel and destination names used for identification only (nominative fair use).</p>
         <p class="footer-operator"><a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate disclosure</a> · <a href="/editorial-policy/">Editorial policy</a> · <a href="/image-policy/">Image policy</a></p>
         <nav class="footer-legal-links" aria-label="Legal">

@@ -1,6 +1,6 @@
 {
   "site": "noravellestays.com",
-  "note": "Every image file under images/ and assets/img/. status documented means the file has a licence that permits commercial use on this site, with licence, licence_url, source_page_url, author, and retrieved. Retrieved 2026-10-27 from the Wikimedia Commons file page. A photograph of a city or street is not a photograph of a named hotel.",
+  "note": "Every image file under images/ and assets/img/. status documented means the file has a licence that permits commercial use on this site, with licence, licence_url, source_page_url, author, and retrieved. Retrieved 2026-10-27 from the Wikimedia Commons file page. A photograph of a city or street is not a photograph of a named hotel. LEGAL_GATE_2027-01: assets/img/hero-lobby.webp (Fullerton Bay Hotel named lobby photo) moved to _legal_hold/images/ pending counsel/brand review; pages now use suite-city-view.webp.",
   "images": [
     {
       "path": "assets/img/breakfast.webp",
@@ -19,25 +19,6 @@
       "synthetic": false,
       "changes": "Resized to a maximum width of 1280 pixels.",
       "attribution_required": false
-    },
-    {
-      "path": "assets/img/hero-lobby.webp",
-      "status": "documented",
-      "licence": "CC BY-SA 4.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Lobby_hall_with_couches_and_chandelier_at_The_Fullerton_Bay_Hotel_Singapore.jpg",
-      "author": "Basile Morin",
-      "retrieved": "2026-10-27",
-      "credit": "Illustrative photograph of the lobby at The Fullerton Bay Hotel in Singapore. Not a hotel reviewed on this site. Photograph by Basile Morin, CC BY-SA 4.0, via Wikimedia Commons. Resized from the original. Retrieved 27 October 2026.",
-      "credit_pages": [
-        "index.html",
-        "hotels/index.html",
-        "hotels/jacksonville/index.html",
-        "guides/how-to-choose-a-luxury-hotel/index.html"
-      ],
-      "synthetic": false,
-      "changes": "Resized to a maximum width of 1280 pixels.",
-      "attribution_required": true
     },
     {
       "path": "assets/img/rooftop-pool.webp",
@@ -300,9 +281,9 @@
       "licence": "CC0 1.0",
       "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "source_page_url": "https://commons.wikimedia.org/wiki/File:San_Antonio_River_Walk_at_night.jpg",
-      "author": "Mikael H\u00e4ggstr\u00f6m",
+      "author": "Mikael Häggström",
       "retrieved": "2026-10-27",
-      "credit": "The San Antonio River Walk at night. This photograph shows the river walk, not a hotel. Photograph by Mikael H\u00e4ggstr\u00f6m, CC0 1.0, via Wikimedia Commons. Resized from the original. Retrieved 27 October 2026.",
+      "credit": "The San Antonio River Walk at night. This photograph shows the river walk, not a hotel. Photograph by Mikael Häggström, CC0 1.0, via Wikimedia Commons. Resized from the original. Retrieved 27 October 2026.",
       "credit_pages": [
         "hotels/san-antonio/index.html"
       ],
@@ -332,9 +313,9 @@
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "source_page_url": "https://commons.wikimedia.org/wiki/File:Downtown_Tampa,_Florida.jpg",
-      "author": "Cl\u00e9ment Bardot",
+      "author": "Clément Bardot",
       "retrieved": "2026-10-27",
-      "credit": "Downtown Tampa, Florida. This photograph shows the city skyline, not a hotel. Photograph by Cl\u00e9ment Bardot, CC BY-SA 4.0, via Wikimedia Commons. Resized from the original. Retrieved 27 October 2026.",
+      "credit": "Downtown Tampa, Florida. This photograph shows the city skyline, not a hotel. Photograph by Clément Bardot, CC BY-SA 4.0, via Wikimedia Commons. Resized from the original. Retrieved 27 October 2026.",
       "credit_pages": [
         "hotels/tampa/index.html"
       ],
