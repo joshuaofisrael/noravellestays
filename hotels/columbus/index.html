@@ -328,12 +328,32 @@
     }
   } catch (e) {}
 </script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YRJCXW4XNK"></script>
+<!-- GA4 loads only after Accept (see /js/consent.js). Consent Mode defaults remain denied above. -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-YRJCXW4XNK');
+  window.__NORAVELLE_GA_ID = 'G-YRJCXW4XNK';
+  window.__NORAVELLE_LOAD_GA = function () {
+    if (window.__NORAVELLE_GA_LOADED) return;
+    window.__NORAVELLE_GA_LOADED = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + window.__NORAVELLE_GA_ID;
+    s.onload = function () {
+      gtag('js', new Date());
+      gtag('config', window.__NORAVELLE_GA_ID, {
+        send_page_view: true,
+        page_location: location.origin + location.pathname
+      });
+    };
+    document.head.appendChild(s);
+  };
+  try {
+    if (localStorage.getItem('mtm-analytics-consent') === 'granted') {
+      gtag('consent', 'update', { 'analytics_storage': 'granted' });
+      window.__NORAVELLE_LOAD_GA();
+    }
+  } catch (e) {}
 </script>
 <script src="/js/consent.js" defer></script>
 </head>
@@ -365,13 +385,13 @@
         <li><a href="/">Home</a></li><li><a href="/hotels/">Hotels</a></li><li aria-current="page">Columbus luxury hotels</li>
       </ol></nav>
       <h1 class="page-title">Luxury hotels in Columbus, Ohio</h1>
-      <p class="byline">By Noravelle Stays Editorial. Last updated 26 October 2026.</p>
+      <p class="byline">By Noravelle Stays Editorial. Last updated 26 October 2026. Hotel fee figures below were read on 26 October 2026 and are not a live quote or guarantee of price or availability.</p>
       <figure class="dayplan-hero">
         <img src="/images/hotels/columbus-hero.jpg" width="1280" height="875" alt="Downtown Columbus, Ohio, from the Main Street Bridge. Photograph of the city, not a hotel." loading="eager">
         <figcaption>Downtown Columbus, Ohio, from the Main Street Bridge. This photograph shows the city, not a hotel. Photograph by Paul Wasneski, <a href="https://creativecommons.org/publicdomain/mark/1.0/" rel="license">Public domain</a>, via <a href="https://commons.wikimedia.org/wiki/File:Downtown_Columbus_View_from_Main_St_Bridge_-_edit1.jpg">Wikimedia Commons</a>. Resized from the original. Retrieved 27 October 2026. <a href="/image-policy/">Image policy</a>.</figcaption>
       </figure>
       <p class="lede">Luxury hotels in Columbus, Ohio in 2026 are a neighborhood choice, and a Columbus luxury stay starts there. For boutique hotels in Columbus, Ohio, open <a href="https://www.marriott.com/en-us/hotels/cmhdm-le-meridien-columbus-the-joseph/overview/" rel="noopener noreferrer" target="_blank">Le Méridien Columbus, The Joseph</a> at 620 North High Street, or <a href="https://www.hilton.com/en/hotels/cmhclgu-graduate-columbus/" rel="noopener noreferrer" target="_blank">Graduate by Hilton Columbus</a> at 750 North High Street. For a historic downtown tower, open <a href="https://www.hotellevequecolumbus.com/" rel="noopener noreferrer" target="_blank">Hotel LeVeque</a> at 50 West Broad Street. For the convention center and Nationwide Arena, open <a href="https://hiltoncolumbusdowntown.com/" rel="noopener noreferrer" target="_blank">Hilton Columbus Downtown</a> at 402 North High Street, or <a href="https://www.hilton.com/en/hotels/cmhpypy-canopy-columbus-downtown-short-north/" rel="noopener noreferrer" target="_blank">Canopy by Hilton</a> at 77 East Nationwide Boulevard when you want the lifestyle hotel between the arena and the galleries. For the south end of downtown, near German Village, open <a href="https://www.marriott.com/en-us/hotels/cmhwi-the-westin-great-southern-columbus/overview/" rel="noopener noreferrer" target="_blank">The Westin Great Southern Columbus</a> at 310 South High Street. For Franklinton, open <a href="https://thejuntohotel.com/" rel="noopener noreferrer" target="_blank">The Junto</a> at 77 Belle Street. For campus, open <a href="https://www.theblackwell.com/" rel="noopener noreferrer" target="_blank">The Blackwell Inn</a> at 2110 Tuttle Park Place. For the shops, open <a href="https://www.hilton.com/en/hotels/cmhchhf-hilton-columbus-at-easton/" rel="noopener noreferrer" target="_blank">Hilton Columbus at Easton</a> at 3900 Chagrin Drive. People searching for 5 star hotels in Columbus, Ohio are usually looking for these full service houses. We do not assign star ratings. The best boutique hotels in Columbus, Ohio on this page are The Joseph, Graduate, Hotel LeVeque, Canopy, and The Junto. Choose the neighborhood first. Then open the official hotel site.</p>
-      <aside class="disclaimer-box" role="note"><p><em>Editorial guidance only. We do not sell lodging, collect payment, or act as merchant of record. Prices and availability change. Verify on the official hotel site before you book. See our <a href="/disclaimer/">Disclaimer</a> and <a href="/affiliate-disclosure/">Affiliate Disclosure</a>. Prices are indicative and subject to change; confirm on the official site.</em></p></aside>
+      <aside class="disclaimer-box" role="note"><p><em>Editorial guidance only. We do not sell lodging, collect payment, or act as merchant of record. Prices and availability change and are not guaranteed. Fee figures on this page are snapshots as of 26 October 2026 unless a sentence names another read date. Verify on the official hotel site before you book. See our <a href="/disclaimer/">Disclaimer</a> and <a href="/affiliate-disclosure/">Affiliate Disclosure</a>.</em></p></aside>
       <aside class="trust-strip" aria-label="Trust notes">
         <ul>
           <li><strong>Independent editorial</strong> Hotels named here do not endorse Noravelle Stays.</li>
@@ -766,7 +786,7 @@
         </div>
       </div>
       <div class="footer-legal">
-        <p>Informational and affiliate referral only. Bookings, payments, and lodging contracts happen on hotel sites — not on Noravelle Stays. We are not a travel agency seller-of-travel for this MVP and are not party to your hotel contract. Hotels named here do not endorse Noravelle Stays. Prices change — verify on the official hotel site before booking. We do not claim to undercut any major OTA’s commission today. <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate Disclosure</a> · <a href="/how-pricing-works/">How we recommend</a></p>
+        <p>Informational editorial only. Affiliate compare programs are not live. Bookings, payments, and lodging contracts happen on hotel sites — not on Noravelle Stays. We are not a travel agency seller-of-travel for this MVP and are not party to your hotel contract. Hotels named here do not endorse Noravelle Stays. Prices change — verify on the official hotel site before booking. We do not claim to undercut any major OTA’s commission today. <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate Disclosure</a> · <a href="/how-pricing-works/">How we recommend</a></p>
         <p class="footer-meta">Hotel and destination names used for identification only (nominative fair use).</p>
         <p class="footer-operator"><a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate disclosure</a> · <a href="/editorial-policy/">Editorial policy</a> · <a href="/image-policy/">Image policy</a></p>
         <nav class="footer-legal-links" aria-label="Legal">

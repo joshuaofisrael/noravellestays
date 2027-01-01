@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Image policy: Noravelle Stays</title>
-  <meta name="description" content="How Noravelle Stays labels AI-generated photos and credits openly licensed photographs. Original images only; no hotel brand or stock photos.">
+  <meta name="description" content="How Noravelle Stays labels AI-generated photos and credits openly licensed city or place photographs. No unlicensed hotel brand photography.">
   <link rel="canonical" href="https://noravellestays.com/image-policy/">
   <meta name="robots" content="index,follow">
   <meta property="og:title" content="Image policy: Noravelle Stays">
-  <meta property="og:description" content="How Noravelle Stays labels AI-generated photos and credits openly licensed photographs. Original images only; no hotel brand or stock photos.">
+  <meta property="og:description" content="How Noravelle Stays labels AI-generated photos and credits openly licensed city or place photographs. No unlicensed hotel brand photography.">
   <meta property="og:url" content="https://noravellestays.com/image-policy/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Noravelle Stays">
@@ -66,12 +66,32 @@
     }
   } catch (e) {}
 </script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YRJCXW4XNK"></script>
+<!-- GA4 loads only after Accept (see /js/consent.js). Consent Mode defaults remain denied above. -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-YRJCXW4XNK');
+  window.__NORAVELLE_GA_ID = 'G-YRJCXW4XNK';
+  window.__NORAVELLE_LOAD_GA = function () {
+    if (window.__NORAVELLE_GA_LOADED) return;
+    window.__NORAVELLE_GA_LOADED = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + window.__NORAVELLE_GA_ID;
+    s.onload = function () {
+      gtag('js', new Date());
+      gtag('config', window.__NORAVELLE_GA_ID, {
+        send_page_view: true,
+        page_location: location.origin + location.pathname
+      });
+    };
+    document.head.appendChild(s);
+  };
+  try {
+    if (localStorage.getItem('mtm-analytics-consent') === 'granted') {
+      gtag('consent', 'update', { 'analytics_storage': 'granted' });
+      window.__NORAVELLE_LOAD_GA();
+    }
+  } catch (e) {}
 </script>
 <script src="/js/consent.js" defer></script>
 </head>
@@ -107,10 +127,10 @@
       <div class="content-block">
         <h2>AI generated photographs</h2>
         <p>Some photographs and photo-style illustrations on this site are AI generated images. They are not photographs of a named hotel, a real booking desk, or a real guest as they appeared. They are decorative illustrations that sit beside the guides. A caption under each of these images says that it is an AI generated photo and includes a link back to this page.</p>
-        <p>We do not use hotel brand photography or commercial stock photos of named properties. We do not present a generic room picture as a specific hotel we review.</p>
+        <p>We do not use unlicensed hotel brand photography or commercial stock photos of named properties as if they were our inventory. We do not present a generic room picture as a specific hotel we review. Named-hotel photographs without a clear commercial-use decision are held under <code>_legal_hold/</code> rather than published.</p>
 
         <h2>Openly licensed photographs</h2>
-        <p>City and street photographs on hotel and day-plan pages are openly licensed images, usually from Wikimedia Commons. Those captions name the photographer, the licence, and the file source. The photograph shows the place named in the caption, not a hotel inventory shot.</p>
+        <p>City and street photographs on hotel and day-plan pages are openly licensed images, usually from Wikimedia Commons. Those captions name the photographer, the licence, and the file source. The photograph shows the place named in the caption, not a hotel inventory shot. Asset-level rows live in <code>content-review/image-licences.json</code> and <code>license-manifest.csv</code>.</p>
 
         <h2>Credits and questions</h2>
         <p>If a licensed photograph is added later, its caption will name the source. Treat every photo-style image labelled AI generated as an illustration, and use this page as the source credit for those images. For corrections or questions, use the <a href="/contact/">contact</a> page. Related trust pages: <a href="/editorial-policy/">editorial and sourcing policy</a>, <a href="/disclaimer/">disclaimer</a>, and <a href="/about/">about</a>.</p>
@@ -150,7 +170,7 @@
         </div>
       </div>
       <div class="footer-legal">
-        <p>Informational and affiliate referral only. Bookings, payments, and lodging contracts happen on hotel sites — not on Noravelle Stays. We are not a travel agency seller-of-travel for this MVP and are not party to your hotel contract. Hotels named here do not endorse Noravelle Stays. Prices change — verify on the official hotel site before booking. We do not claim to undercut any major OTA’s commission today. <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate Disclosure</a> · <a href="/how-pricing-works/">How we recommend</a></p>
+        <p>Informational editorial only. Affiliate compare programs are not live. Bookings, payments, and lodging contracts happen on hotel sites — not on Noravelle Stays. We are not a travel agency seller-of-travel for this MVP and are not party to your hotel contract. Hotels named here do not endorse Noravelle Stays. Prices change — verify on the official hotel site before booking. We do not claim to undercut any major OTA’s commission today. <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate Disclosure</a> · <a href="/how-pricing-works/">How we recommend</a></p>
         <p class="footer-meta">Hotel and destination names used for identification only (nominative fair use).</p>
         <p class="footer-operator"><a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate disclosure</a> · <a href="/editorial-policy/">Editorial policy</a> · <a href="/image-policy/">Image policy</a></p>
         <nav class="footer-legal-links" aria-label="Legal">

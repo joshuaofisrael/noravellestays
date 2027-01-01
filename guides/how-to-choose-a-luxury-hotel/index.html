@@ -14,7 +14,7 @@
   <meta property="og:site_name" content="Noravelle Stays">
   <meta property="article:published_time" content="2026-10-26">
   <meta property="article:modified_time" content="2026-10-26">
-  <meta property="og:image" content="https://noravellestays.com/assets/img/hero-lobby.webp">
+  <meta property="og:image" content="https://noravellestays.com/assets/img/suite-city-view.webp">
   <link rel="stylesheet" href="/css/styles.css">
   <script type="application/ld+json">
 {
@@ -37,7 +37,7 @@
       },
       "mainEntityOfPage": "https://noravellestays.com/guides/how-to-choose-a-luxury-hotel/",
       "description": "How to identify a truly luxury hotel before you book: service ratios, room size, quiet design, real reviews and official site checks.",
-      "image": "https://noravellestays.com/assets/img/hero-lobby.webp"
+      "image": "https://noravellestays.com/assets/img/suite-city-view.webp"
     },
     {
       "@type": "BreadcrumbList",
@@ -111,12 +111,32 @@
     }
   } catch (e) {}
 </script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YRJCXW4XNK"></script>
+<!-- GA4 loads only after Accept (see /js/consent.js). Consent Mode defaults remain denied above. -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-YRJCXW4XNK');
+  window.__NORAVELLE_GA_ID = 'G-YRJCXW4XNK';
+  window.__NORAVELLE_LOAD_GA = function () {
+    if (window.__NORAVELLE_GA_LOADED) return;
+    window.__NORAVELLE_GA_LOADED = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + window.__NORAVELLE_GA_ID;
+    s.onload = function () {
+      gtag('js', new Date());
+      gtag('config', window.__NORAVELLE_GA_ID, {
+        send_page_view: true,
+        page_location: location.origin + location.pathname
+      });
+    };
+    document.head.appendChild(s);
+  };
+  try {
+    if (localStorage.getItem('mtm-analytics-consent') === 'granted') {
+      gtag('consent', 'update', { 'analytics_storage': 'granted' });
+      window.__NORAVELLE_LOAD_GA();
+    }
+  } catch (e) {}
 </script>
 <script src="/js/consent.js" defer></script>
 </head>
@@ -152,8 +172,8 @@
       <p class="byline">By Noravelle Stays Editorial. Last updated 26 October 2026.</p>
       <p class="lede">Choose a luxury hotel by testing the room, the quiet, and the official site, not the word luxury in the name. Ask about staff at night, the real size of the suite, which side is quiet, and which fees sit outside the rate. Then book on the hotel's own website and keep the answer in writing.</p>
       <figure class="section-figure">
-        <img src="/assets/img/hero-lobby.webp" width="1280" height="720" alt="Illustrative photograph of the lobby at The Fullerton Bay Hotel in Singapore, not a hotel reviewed on this site." loading="eager" decoding="async">
-        <figcaption>Illustrative photograph of the lobby at The Fullerton Bay Hotel in Singapore. Not a hotel reviewed on this site. Photograph by Basile Morin, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Lobby_hall_with_couches_and_chandelier_at_The_Fullerton_Bay_Hotel_Singapore.jpg">Wikimedia Commons</a>. Resized from the original. Retrieved 27 October 2026. <a href="/image-policy/">Image policy</a>.</figcaption>
+        <img src="/assets/img/suite-city-view.webp" width="1280" height="720" alt="Illustrative photograph of hotel bedroom windows, not a hotel reviewed on this site." loading="eager" decoding="async">
+        <figcaption>Illustrative photograph of hotel bedroom windows. Not a hotel reviewed on this site. Photograph by Markus Spiske, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license">CC0 1.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Hotel_bedroom_windows_(Unsplash).jpg">Wikimedia Commons</a>. Resized from the original. Retrieved 27 October 2026. <a href="/image-policy/">Image policy</a>.</figcaption>
       </figure>
       <aside class="disclaimer-box" role="note"><p><em>Editorial guidance only. We do not sell lodging, collect payment, or act as merchant of record. Hotels named on other pages do not endorse us. See our <a href="/disclaimer/">Disclaimer</a> and <a href="/affiliate-disclosure/">Affiliate Disclosure</a>.</em></p></aside>
       <div class="content-block">
@@ -311,7 +331,7 @@
         </div>
       </div>
       <div class="footer-legal">
-        <p>Informational and affiliate referral only. Bookings, payments, and lodging contracts happen on hotel sites, not on Noravelle Stays. We are not a travel agency and we are not party to your hotel contract. Hotels named here do not endorse Noravelle Stays. Prices change. Verify on the official hotel site before booking. We do not claim to undercut any major OTA commission today. <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate Disclosure</a> · <a href="/how-pricing-works/">How we recommend</a></p>
+        <p>Informational editorial only. Affiliate compare programs are not live. Bookings, payments, and lodging contracts happen on hotel sites, not on Noravelle Stays. We are not a travel agency and we are not party to your hotel contract. Hotels named here do not endorse Noravelle Stays. Prices change. Verify on the official hotel site before booking. We do not claim to undercut any major OTA commission today. <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate Disclosure</a> · <a href="/how-pricing-works/">How we recommend</a></p>
         <p class="footer-meta">Hotel and destination names used for identification only (nominative fair use).</p>
         <p class="footer-operator"><a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate disclosure</a> · <a href="/editorial-policy/">Editorial policy</a> · <a href="/image-policy/">Image policy</a></p>
         <nav class="footer-legal-links" aria-label="Legal">

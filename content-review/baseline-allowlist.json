@@ -5,36 +5,36 @@
   "pages": [
     {
       "path": "hotels/denver/index.html",
-      "sha256": "64573c6da2dc54c75127a2aabacbdc5412a794d5dc85200181f33165b07cd450",
+      "sha256": "2a31be357e3945ef2a02b76f7b7665dba3e16b338961dd8d24d041bb0b9149cd",
       "exemptions": [
         {
           "rule": "6",
           "key": "vote"
         }
       ],
-      "reason": "Election term screen matched vote. The CTA placeholder was edited on 20 Nov 2026. The vote sentence was left as written. The election screen matched vote because the page says an RTD board vote could change evening train frequency. That is not an election guide. Allowlisted for this sha256 only. Not an approval by Joshua. A changed file is checked again."
+      "reason": "Election term screen matched vote. The CTA placeholder was edited on 20 Nov 2026. The vote sentence was left as written. The election screen matched vote because the page says an RTD board vote could change evening train frequency. That is not an election guide. Allowlisted for this sha256 only. Not an approval by Joshua. A changed file is checked again. Sha256 refreshed on 1 Jan 2027 after legal-gate-2027-01 consent deferral, affiliate footer accuracy, and AdSense hold comment. The exempted wording was not changed."
     },
     {
       "path": "travel/index.html",
-      "sha256": "2c94183bc4d48f97024b81ab48600ed3f65ff84a5ecd9313673f6e609c95e6f5",
+      "sha256": "2a1b25393d428eda91cdce9b7b3be1e0f5ec251a8d2e8aee9180d597adc34744",
       "exemptions": [
         {
           "rule": "4",
           "key": "missing-external-source"
         }
       ],
-      "reason": "This page has a factual claim section and no off site source URL. This Article is the holiday guide index. Its links stay on this site, so the source URL check fails. The page was left as written. Allowlisted for this sha256 only. Not an approval by Joshua. A changed file is checked again. Sha256 refreshed on 16 Nov 2026 after the Epic Pass card was updated to say the 15 November price date has passed. The rule 4 issue is unchanged: this Article is the holiday guide index, and its links are mostly on this site, so the source URL check still fails. Sha256 refreshed again on the evening of 16 Nov 2026 after the hub card was updated to the official 6 December 2026 last day to buy. The rule 4 issue is unchanged. Sha256 refreshed again on the morning of 17 Nov 2026 after the hub card was updated to the adult Epic Pass price of $1,245. The rule 4 issue is unchanged. Sha256 refreshed on 19 Nov 2026 after sitewide footer and image-policy caption links. The exempted wording was not changed."
+      "reason": "This page has a factual claim section and no off site source URL. This Article is the holiday guide index. Its links stay on this site, so the source URL check fails. The page was left as written. Allowlisted for this sha256 only. Not an approval by Joshua. A changed file is checked again. Sha256 refreshed on 16 Nov 2026 after the Epic Pass card was updated to say the 15 November price date has passed. The rule 4 issue is unchanged: this Article is the holiday guide index, and its links are mostly on this site, so the source URL check still fails. Sha256 refreshed again on the evening of 16 Nov 2026 after the hub card was updated to the official 6 December 2026 last day to buy. The rule 4 issue is unchanged. Sha256 refreshed again on the morning of 17 Nov 2026 after the hub card was updated to the adult Epic Pass price of $1,245. The rule 4 issue is unchanged. Sha256 refreshed on 19 Nov 2026 after sitewide footer and image-policy caption links. The exempted wording was not changed. Sha256 refreshed on 1 Jan 2027 after legal-gate-2027-01 consent deferral, affiliate footer accuracy, and AdSense hold comment. The exempted wording was not changed."
     },
     {
       "path": "travel/ryder-cup-2027-adare-manor/index.html",
-      "sha256": "b840cdc372f7d2fc508e9d3f5b3582fc1dffd3db3509b291f013e02bff516ef4",
+      "sha256": "847fa9b991cd62a2cfe151f93353360e7afa08c5fc40224ae8bfe270701ae304",
       "exemptions": [
         {
           "rule": "6",
           "key": "ballot"
         }
       ],
-      "reason": "Election term screen matched ballot. Live wording was not changed. The election screen matched ballot because the page quotes Ryder Cup ticket sales. That is not an election guide. The sentences were left as written. Allowlisted for this sha256 only. Not an approval by Joshua. A changed file is checked again. AdSense head snippet on main changed this sha256. The rule 6 ballot wording was not changed. Sha256 refreshed on 19 Nov 2026 after sitewide footer and image-policy caption links. The exempted wording was not changed."
+      "reason": "Election term screen matched ballot. Live wording was not changed. The election screen matched ballot because the page quotes Ryder Cup ticket sales. That is not an election guide. The sentences were left as written. Allowlisted for this sha256 only. Not an approval by Joshua. A changed file is checked again. AdSense head snippet on main changed this sha256. The rule 6 ballot wording was not changed. Sha256 refreshed on 19 Nov 2026 after sitewide footer and image-policy caption links. The exempted wording was not changed. Sha256 refreshed on 1 Jan 2027 after legal-gate-2027-01 consent deferral, affiliate footer accuracy, and AdSense hold comment. The exempted wording was not changed."
     }
   ]
 }

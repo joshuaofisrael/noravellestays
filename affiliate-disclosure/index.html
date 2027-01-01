@@ -65,12 +65,32 @@
     }
   } catch (e) {}
 </script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YRJCXW4XNK"></script>
+<!-- GA4 loads only after Accept (see /js/consent.js). Consent Mode defaults remain denied above. -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-YRJCXW4XNK');
+  window.__NORAVELLE_GA_ID = 'G-YRJCXW4XNK';
+  window.__NORAVELLE_LOAD_GA = function () {
+    if (window.__NORAVELLE_GA_LOADED) return;
+    window.__NORAVELLE_GA_LOADED = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + window.__NORAVELLE_GA_ID;
+    s.onload = function () {
+      gtag('js', new Date());
+      gtag('config', window.__NORAVELLE_GA_ID, {
+        send_page_view: true,
+        page_location: location.origin + location.pathname
+      });
+    };
+    document.head.appendChild(s);
+  };
+  try {
+    if (localStorage.getItem('mtm-analytics-consent') === 'granted') {
+      gtag('consent', 'update', { 'analytics_storage': 'granted' });
+      window.__NORAVELLE_LOAD_GA();
+    }
+  } catch (e) {}
 </script>
 <script src="/js/consent.js" defer></script>
 </head>
@@ -102,26 +122,28 @@
         <li><a href="/">Home</a></li><li aria-current="page">Affiliate Disclosure</li>
       </ol></nav>
       <h1 class="page-title">Affiliate Disclosure</h1>
-      <p class="lede">Noravelle Stays, operated by Joshua Israel Ventures LLC, may earn a commission if you book through an affiliate link, at no extra cost to you. Last updated September 9, 2026.</p>
+      <p class="lede">Current status: <strong>no live affiliate booking links</strong> on Noravelle Stays. Affiliate program signups were stopped. Last updated 1 January 2027.</p>
       <div class="content-block">
         <p>This website is owned and operated by <strong>Joshua Israel Ventures LLC</strong>.</p>
-        <p>Noravelle Stays publishes editorial guidance for <strong>boutique, design-forward, and luxury-leaning</strong> US stays — not a cheap-hotels marketplace. Soft <strong>Compare rates</strong> CTAs may earn commissions when partner links are live; we do not invent live affiliate URLs or process checkout.</p>
-        <h2>How we may earn money</h2>
-        <p>Some links and CTAs on this site may be <strong>affiliate</strong> relationships. If you click through and complete a booking or purchase on another site, we may earn a commission at <strong>no additional cost to you</strong>. We may also use display advertising or similar programs in the future.</p>
-        <p>Partners may include online travel agencies (OTAs), hotel booking networks, flight metasearch/affiliate networks (Travelpayouts / Kayak-class), and related programs when those links go live. Partner lists can change. CTAs are labeled <strong>Compare rates</strong> (or similar) — we do not require live affiliate URLs on every page at launch.</p>
-        
-        <h2>Flight affiliate partnerships</h2>
-        <p>We may participate in <strong>flight</strong> affiliate or metasearch programs (for example, Travelpayouts / Aviasales-class networks, Kayak affiliate, or similar). When those links are live, CTAs labeled <strong>Compare flights</strong> (or similar) may earn us a commission if you complete a booking on the partner site — typically at no extra cost to you versus using that partner without our link.</p>
-        <p><strong>Flight affiliate economics are often thinner than hotel affiliates.</strong> Some OTA creator programs pay little or nothing on flights (for example, Expedia Creator is commonly reported to pay $0 on flight bookings). We prefer flight-capable networks rather than relying on hotel-only programs for air CTAs.</p>
-        <p>There are no live flight affiliate links on the site today. If one is added, it will be labeled where it appears and listed on this page.</p>
+        <p>Noravelle Stays publishes editorial guidance for <strong>boutique, design-forward, and luxury-leaning</strong> US stays — not a cheap-hotels marketplace. Primary hotel buttons go to each hotel’s <strong>official website</strong>. Soft <strong>Compare rates</strong> / <strong>Compare flights</strong> slots in <code>js/affiliates.js</code> remain <code>#</code> placeholders and are <strong>not live</strong>.</p>
+        <h2>Current status (1 January 2027)</h2>
+        <ul>
+          <li><strong>Hotel affiliate links:</strong> none live. Signups for affiliate programs were stopped. Compare-rate slots do not send you to a booking partner and do not earn a commission today.</li>
+          <li><strong>Flight affiliate links:</strong> none live. Same hold.</li>
+          <li><strong>Car-rental affiliate links:</strong> none live.</li>
+          <li><strong>Display advertising:</strong> Google AdSense may appear on some pages when enabled. That is advertising, not an affiliate booking link. See the <a href="/privacy/">privacy policy</a> and <a href="/disclaimer/">disclaimer</a>.</li>
+        </ul>
+        <h2>If affiliate links are added later</h2>
+        <p>If Joshua Israel Ventures LLC later approves a partner and replaces a placeholder with a live URL, that link will be labeled where it appears, listed on this page with the partner name and date, and disclosed as affiliate. A commission, if any, would typically be at <strong>no additional cost to you</strong> versus using that partner without our link. Until that happens, do not treat compare buttons or footer language as evidence of a live affiliate relationship.</p>
+        <p>Possible future partners (not live today) could include OTAs, hotel booking networks, or flight metasearch/affiliate networks. Naming them here is not a claim that those links exist on the site.</p>
 
         <h2>What this site is not</h2>
-        <p>Affiliate referral does <strong>not</strong> make us the merchant of record. We do not collect lodging payments, issue confirmations, or act as the lodging seller. Bookings and contracts are between you and the hotel.</p>
+        <p>Editorial referral and any future affiliate referral do <strong>not</strong> make us the merchant of record. We do not collect lodging payments, issue confirmations, or act as the lodging seller. Bookings and contracts are between you and the hotel.</p>
         <h2>Editorial independence</h2>
-        <p>Commissions do not determine our neighborhood guidance or destination recommendations. We may discuss areas or trip types critically. Affiliate relationships do not mean a hotel endorses us.</p>
+        <p>Commissions do not determine our neighborhood guidance or destination recommendations. We may discuss areas or trip types critically. Hotels named here do not endorse Noravelle Stays.</p>
         <h2>FTC note</h2>
-        <p>This disclosure is provided in line with applicable US guidance on endorsements and affiliate marketing (including FTC guidelines). We aim to be transparent whenever compensation may be involved.</p>
-        <p class="note">See also our <a href="/how-pricing-works/">How pricing works</a> page for an honest view of affiliate commissions today versus longer-term direct-hotel goals.</p>
+        <p>This disclosure is provided in line with applicable US guidance on endorsements and affiliate marketing (including FTC guidelines). We aim to be transparent whenever compensation may be involved — including when it is <em>not</em> involved because affiliate links are closed.</p>
+        <p class="note">See also our <a href="/how-pricing-works/">How pricing works</a> page for how recommendations work while affiliate compare remains closed.</p>
         <p>© 2026 Joshua Israel Ventures LLC. All rights reserved. Noravelle Stays is a trade name of Joshua Israel Ventures LLC, a Florida limited liability company.</p>
       </div>
 
@@ -160,7 +182,7 @@
         </div>
       </div>
       <div class="footer-legal">
-        <p>Informational and affiliate referral only. Bookings, payments, and lodging contracts happen on hotel sites — not on Noravelle Stays. We are not a travel agency seller-of-travel for this MVP and are not party to your hotel contract. Hotels named here do not endorse Noravelle Stays. Prices change — verify on the official hotel site before booking. We do not claim to undercut any major OTA’s commission today. <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate Disclosure</a> · <a href="/how-pricing-works/">How we recommend</a></p>
+        <p>Informational editorial only. Affiliate compare programs are not live. Bookings, payments, and lodging contracts happen on hotel sites — not on Noravelle Stays. We are not a travel agency seller-of-travel for this MVP and are not party to your hotel contract. Hotels named here do not endorse Noravelle Stays. Prices change — verify on the official hotel site before booking. We do not claim to undercut any major OTA’s commission today. <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate Disclosure</a> · <a href="/how-pricing-works/">How we recommend</a></p>
         <p class="footer-meta">Hotel and destination names used for identification only (nominative fair use).</p>
         <p class="footer-operator"><a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate disclosure</a> · <a href="/editorial-policy/">Editorial policy</a> · <a href="/image-policy/">Image policy</a></p>
         <nav class="footer-legal-links" aria-label="Legal">
