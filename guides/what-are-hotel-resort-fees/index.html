@@ -3,6 +3,41 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Google tag (gtag.js) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'analytics_storage': 'denied',
+    'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],
+    'wait_for_update': 500
+  });
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'analytics_storage': 'granted'
+  });
+  try {
+    var storedConsent = localStorage.getItem('mtm-analytics-consent');
+    if (storedConsent === 'denied') {
+      gtag('consent', 'update', { 'analytics_storage': 'denied', 'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied' });
+    } else if (storedConsent === 'granted') {
+      gtag('consent', 'update', { 'analytics_storage': 'granted', 'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted' });
+    }
+  } catch (e) {}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YRJCXW4XNK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YRJCXW4XNK');
+</script>
   <title>What Are Hotel Resort Fees? How They Work | Noravelle Stays</title>
   <meta name="description" content="Hotel resort fees are mandatory per-night charges often added after the room rate. Learn what they cover, how to spot them, and how to compare the true nightly cost.">
   <link rel="canonical" href="https://noravellestays.com/guides/what-are-hotel-resort-fees/">
@@ -79,30 +114,9 @@
     ]
   }
   </script>
-<!-- Google tag (gtag.js) -->
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('consent', 'default', {
-    'analytics_storage': 'denied',
-    'ad_storage': 'denied',
-    'ad_user_data': 'denied',
-    'ad_personalization': 'denied'
-  });
-  try {
-    if (localStorage.getItem('mtm-analytics-consent') === 'granted') {
-      gtag('consent', 'update', { 'analytics_storage': 'granted' });
-    }
-  } catch (e) {}
-</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YRJCXW4XNK"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-YRJCXW4XNK');
-</script>
-<script src="/js/consent.js" defer></script>
+<script src="/js/consent.js?v=ads1228" defer></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5681559774142917" crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-5681559774142917">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -115,6 +129,7 @@
           <li><a href="/best-rooms/">Best rooms</a></li>
           <li><a href="/hotels/">Hotels</a></li>
           <li><a href="/travel/">Trip guides</a></li>
+          <li><a href="/travel/national-park-reservations/">Park bookings</a></li>
           <li><a href="/destinations/">Destinations</a></li>
           <li><a href="/day-plans/">Day plans</a></li>
           <li><a href="/guides/" aria-current="page">Guides</a></li>
@@ -136,8 +151,8 @@
       <aside class="disclaimer-box" role="note"><p><em>Editorial guidance only. We do not sell lodging, collect payment, or act as merchant of record. Fee policies change. Verify the total on the hotel or booking site before you pay. See our <a href="/disclaimer/">Disclaimer</a> and <a href="/affiliate-disclosure/">Affiliate Disclosure</a>.</em></p></aside>
 
       <figure class="section-figure">
-        <img src="/assets/img/ai-hotel-resort-fee-desk.webp" width="1280" height="720" alt="AI generated image of a guest reviewing a bill at a luxury hotel front desk" loading="eager" decoding="async">
-        <figcaption>AI generated illustrative image created for Noravelle Stays. Not a photograph of a real booking or a named hotel. <a href="/image-policy/">Image policy</a>.</figcaption>
+        <img src="/assets/img/ai-hotel-resort-fee-desk.webp" srcset="/assets/img/ai-hotel-resort-fee-desk-800.webp 800w, /assets/img/ai-hotel-resort-fee-desk.webp 1280w" sizes="(max-width: 840px) 100vw, 800px" width="1280" height="720" alt="AI generated image of a guest reviewing a bill at a luxury hotel front desk" loading="eager" decoding="async">
+        <figcaption>Illustrative image of a guest reviewing a bill at a hotel front desk. Not a photograph of a real booking or a named hotel. <a href="/image-policy/">Source</a>.</figcaption>
       </figure>
 
       <div class="content-block">
@@ -171,6 +186,7 @@
           <li>If you will not use the listed amenities, still treat the fee as real money unless the hotel confirms a waiver in writing.</li>
           <li>At checkout, check the folio for the fee name. Catch mistakes before you leave the desk.</li>
         </ul>
+        <p>A resort fee is a charge for the stay. A card hold at check in is a different rule. If the pending amount on the card is larger than the room rate, that is usually an incidental hold or deposit, not a second resort fee. The hold, the release clock, and the difference from a mandatory fee are on <a href="/guides/hotel-incidental-holds-and-deposits/">hotel incidental holds and deposits</a>.</p>
         <p>Noravelle Stays does not collect payment or confirm reservations. Hotels named on this site do not endorse us. When you are ready to book, use the official hotel website linked from our hotel pages, then verify the total yourself.</p>
 
         <div class="faq" style="margin-top:1.5rem;">
@@ -189,6 +205,7 @@
           <h2>Compare another fee or cancel rule</h2>
           <ul>
             <li><a href="/guides/hotel-cancellation-policies/">Hotel cancellation policies</a></li>
+            <li><a href="/guides/hotel-incidental-holds-and-deposits/">Hotel incidental holds and deposits</a></li>
             <li><a href="/guides/early-check-in-and-late-checkout/">Early check-in and late checkout</a></li>
             <li><a href="/how-pricing-works/">How pricing works on this site</a></li>
             <li><a href="/guides/how-to-choose-a-luxury-hotel/">How to choose a luxury hotel</a></li>
@@ -197,10 +214,10 @@
         <div class="related-reads" aria-label="Related guides">
           <h2>Related reads</h2>
           <div class="related-reads-grid">
-            <a class="related-read" href="/guides/hotel-cancellation-policies/"><img src="/assets/img/ai-hotel-cancellation-desk.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><span>Hotel cancellation policies</span></a> <a href="/image-policy/" class="image-policy-link">Image policy</a>
-            <a class="related-read" href="/guides/early-check-in-and-late-checkout/"><img src="/assets/img/ai-early-checkin-nightstand.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><span>Early check-in and late checkout</span></a> <a href="/image-policy/" class="image-policy-link">Image policy</a>
-            <a class="related-read" href="/guides/boutique-vs-luxury-hotel/"><img src="/assets/img/ai-boutique-hotel-courtyard.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><span>Boutique vs luxury hotel</span></a> <a href="/image-policy/" class="image-policy-link">Image policy</a>
-            <a class="related-read" href="/hotels/"><img src="/assets/img/suite-city-view.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><span>Hotel guides by city</span></a> <a href="/image-policy/" class="image-policy-link">Image policy</a>
+            <a class="related-read" href="/guides/hotel-cancellation-policies/"><img src="/assets/img/ai-hotel-cancellation-desk.webp" srcset="/assets/img/ai-hotel-cancellation-desk-800.webp 800w, /assets/img/ai-hotel-cancellation-desk.webp 1280w" sizes="(max-width: 840px) 100vw, 800px" width="640" height="360" alt="" loading="lazy" decoding="async"><span>Hotel cancellation policies</span></a> <a href="/image-policy/" class="image-policy-link">Image policy</a>
+            <a class="related-read" href="/guides/early-check-in-and-late-checkout/"><img src="/assets/img/ai-early-checkin-nightstand.webp" srcset="/assets/img/ai-early-checkin-nightstand-800.webp 800w, /assets/img/ai-early-checkin-nightstand.webp 1280w" sizes="(max-width: 840px) 100vw, 800px" width="640" height="360" alt="" loading="lazy" decoding="async"><span>Early check-in and late checkout</span></a> <a href="/image-policy/" class="image-policy-link">Image policy</a>
+            <a class="related-read" href="/guides/boutique-vs-luxury-hotel/"><img src="/assets/img/ai-boutique-hotel-courtyard.webp" srcset="/assets/img/ai-boutique-hotel-courtyard-800.webp 800w, /assets/img/ai-boutique-hotel-courtyard.webp 1280w" sizes="(max-width: 840px) 100vw, 800px" width="640" height="360" alt="" loading="lazy" decoding="async"><span>Boutique vs luxury hotel</span></a> <a href="/image-policy/" class="image-policy-link">Image policy</a>
+            <a class="related-read" href="/hotels/"><img src="/assets/img/suite-city-view.webp" srcset="/assets/img/suite-city-view-800.webp 800w, /assets/img/suite-city-view.webp 1280w" sizes="(max-width: 840px) 100vw, 800px" width="640" height="360" alt="" loading="lazy" decoding="async"><span>Hotel guides by city</span></a> <a href="/image-policy/" class="image-policy-link">Image policy</a>
           </div>
         </div>
         <div class="sources-box">
@@ -230,6 +247,7 @@
             <li><a href="/day-plans/">Day plans</a></li>
             <li><a href="/guides/">Guides</a></li>
             <li><a href="/resources/">Resources</a></li>
+            <li><a href="/travel/national-park-reservations/">National park reservation windows</a></li>
             <li><a href="/how-pricing-works/">How we recommend</a></li>
           </ul>
         </div>

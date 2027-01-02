@@ -35,6 +35,9 @@ Every URL path for the static site (`noravellestays.com`):
 - `/guides/`
 - `/guides/austin-weekend-trip/`
 - `/guides/charleston-weekend-trip/`
+- `/guides/hotel-airport-shuttles/`
+- `/guides/king-two-queens-or-connecting-rooms/`
+- `/guides/hotel-incidental-holds-and-deposits/`
 - `/guides/denver-weekend-trip/`
 - `/guides/how-we-pick-luxury-hotels/`
 - `/guides/boutique-vs-luxury-hotel/`

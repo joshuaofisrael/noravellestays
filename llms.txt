@@ -59,7 +59,8 @@
 ## Weekend trips and day plans
 
 - [Austin weekend](https://noravellestays.com/guides/austin-weekend-trip/): A South Congress or downtown base, one destination dinner, and buffers for festival traffic.
-- [Charleston weekend](https://noravellestays.com/guides/charleston-weekend-trip/): A Historic District boutique base, one destination dinner, and wedding season inventory notes.
+- [Charleston weekend](https://noravellestays.com/guides/charleston-weekend-trip/): A 48 hour plan for historic sites, harbor views, museums, and a downtown stay. Updated 2 January 2027.
+- [Hotel airport shuttles](https://noravellestays.com/guides/hotel-airport-shuttles/): How to check whether a hotel offers a shuttle, whether it is complimentary, and which room notes matter near an airport. Official hotel pages read 2 January 2027.
 - [Denver weekend](https://noravellestays.com/guides/denver-weekend-trip/): A LoDo or Cherry Creek base, altitude aware pacing, and one destination dinner.
 - [Nashville weekend](https://noravellestays.com/guides/nashville-weekend-trip/): A Gulch or Music Row base, one Broadway night if you want it, and quieter dining otherwise.
 - [Savannah weekend](https://noravellestays.com/guides/savannah-weekend-trip/): A Historic District boutique or courtyard inn, with noise filters near River Street.
@@ -79,11 +80,25 @@
 - [Best days to fly Thanksgiving 2026](https://noravellestays.com/travel/thanksgiving-2026/): Expected peak days for flying and driving, book by guidance, and luxury hotel angles in cities the site covers. Last updated 27 Oct 2026.
 - [Christmas travel 2026](https://noravellestays.com/travel/christmas-travel-2026/): Christmas Day and New Year's Day timing, festive stays, New Year's Eve neighborhood ideas, and a link to the Winter Classic guide.
 - [Rockefeller tree lighting 2026](https://noravellestays.com/travel/rockefeller-tree-lighting-2026/): The tree is lit Wednesday 2 December 2026, from 7 to 10 p.m. ET. Lighting night, hotels a short walk from Rockefeller Center, a 3 night December shape, and the best week to visit. Facts checked on rockefellercenter.com and NBC. Updated 27 Oct 2026.
-- [Epic Pass deadlines and luxury ski hotels, 2026 to 2027](https://noravellestays.com/travel/epic-pass-deadlines-2026/): Official last day to buy is 6 December 2026. Adult Epic Pass $1,245 per the 16 November 2026 Vail Resorts release, rechecked 19 Nov 2026. Mountain Collective adult pass $759 as of 19 Nov 2026. Confirm the live Epic price on epicpass.com. Ikon deadlines, resort opening days, and verified ski in, ski out hotels. No invented rates.
+- [Epic Pass deadlines and luxury ski hotels, 2026 to 2027](https://noravellestays.com/travel/epic-pass-deadlines-2026/): Last day to buy was 6 December 2026. On 2 January 2027 epicpass.com still says 2026/27 passes are off sale. Buy lift tickets in advance if you do not already hold a pass. Refresh owner: Travel site bot.
 - [Winter Classic 2027 in Salt Lake City](https://noravellestays.com/travel/winter-classic-2027-salt-lake-city/): Mammoth versus Avalanche at Rice-Eccles Stadium on 31 December 2026, with verified hotels, UTA, and New Year's Eve limits. No resale prices.
 - [MLK weekend 2027](https://noravellestays.com/travel/mlk-weekend-2027/): Monday 18 January 2027 luxury long weekend ideas in cities the site already covers, with book by guidance.
 - [Spring break 2027 luxury destinations](https://noravellestays.com/travel/spring-break-2027/): An approximate window around Easter Sunday 28 March 2027, with a luxury shortlist and a separate note on party trips.
 - [Ryder Cup 2027 Adare Manor hotels](https://noravellestays.com/travel/ryder-cup-2027-adare-manor/): Official dates, ticket and hospitality channels, Ireland logistics, and lodging cautions. Availability and prices stay on the official sites. Ticket status reread 27 Oct 2026.
+
+## National park reservation windows
+
+- [Park bookings hub](https://noravellestays.com/travel/national-park-reservations/): Evergreen campsite, lodge, permit lottery, and timed-entry windows for the ten most visited US national parks in 2025. Sourced from NPS.gov and Recreation.gov. No invented dates. Checked 31 Dec 2026.
+- [Great Smoky Mountains](https://noravellestays.com/travel/national-park-reservations/great-smoky-mountains/): Frontcountry Recreation.gov reservations; hike-in LeConte Lodge; backcountry permits.
+- [Zion](https://noravellestays.com/travel/national-park-reservations/zion/): Watchman six-month window; Angels Landing seasonal and day-before lotteries.
+- [Yellowstone](https://noravellestays.com/travel/national-park-reservations/yellowstone/): About six-month rolling campgrounds for 2027; backcountry early access lottery March 1–20.
+- [Grand Canyon](https://noravellestays.com/travel/national-park-reservations/grand-canyon/): Six-month rim campgrounds; no timed entry for entry; Phantom Ranch lottery about 15 months ahead.
+- [Yosemite](https://noravellestays.com/travel/national-park-reservations/yosemite/): Staggered campground releases at 7 a.m. PT; no timed entry in 2026; Half Dome March lottery.
+- [Rocky Mountain](https://noravellestays.com/travel/national-park-reservations/rocky-mountain/): Summer campsites six months ahead; 2026 timed entry with monthly Recreation.gov releases.
+- [Acadia](https://noravellestays.com/travel/national-park-reservations/acadia/): 90% / 10% campground releases; Cadillac Summit Road vehicle reservations in season.
+- [Grand Teton](https://noravellestays.com/travel/national-park-reservations/grand-teton/): Six-month camping; GTLC lodging on a 12-month rolling basis; 2027 backcountry opens 11 Jan 2027.
+- [Olympic](https://noravellestays.com/travel/national-park-reservations/olympic/): No entrance reservation; staggered campground windows including Kalaloch loops.
+- [Glacier](https://noravellestays.com/travel/national-park-reservations/glacier/): Reservation campgrounds mostly six months; vehicle reservations not required in 2026.
 
 ## Best rooms
 
@@ -107,3 +122,19 @@
 - [US luxury hotel trends](https://noravellestays.com/resources/us-luxury-hotel-trends/): A 2026 brief on US luxury and boutique hotel demand, with public sources and no invented rate tables.
 - [Hotel cancellation policies](https://noravellestays.com/guides/hotel-cancellation-policies/): Free-cancel vs prepaid rates and how to read cancel deadlines. Updated 5 Nov 2026.
 - [Early check-in and late checkout](https://noravellestays.com/guides/early-check-in-and-late-checkout/): Hotel timing, fees, and request tips for US stays. Updated 5 Nov 2026.
+
+## Covered 31 Dec 2026 (Step 2 SEO)
+- https://noravellestays.com/best-rooms/windsor-court-new-orleans/ | UPGRADE (location, airport drive via OSM/OSRM, things to do from hotel New Orleans page)
+- https://noravellestays.com/hotels/nashville/ | REFRESH (title Hotels Compared by Area, direct answer, distinct from where-to-stay guide)
+- https://noravellestays.com/travel/epic-pass-deadlines-2026/ | REFRESH (official off sale recheck 31 Dec 2026, CTR title)
+- https://noravellestays.com/guides/new-york-vs-miami-luxury-hotels/ | UPGRADE (CTR title, direct answer, related reads)
+- https://noravellestays.com/guides/early-check-in-and-late-checkout/ | UPGRADE (CTR title, direct answer, Nashville hotels link)
+- [Hotel incidental holds and deposits](https://noravellestays.com/guides/hotel-incidental-holds-and-deposits/): how temporary card authorizations and deposits work.
+
+## Covered 2 Jan 2027 (Step 2 SEO)
+- https://noravellestays.com/guides/hotel-airport-shuttles/ | NEW (official hotel shuttle table, Nashville and Miami airport links)
+- https://noravellestays.com/guides/charleston-weekend-trip/ | UPGRADE (48 hour historic sites and harbor plan)
+- https://noravellestays.com/travel/epic-pass-deadlines-2026/ | REFRESH (epicpass.com recheck 2 January 2027, last day to buy title)
+- https://noravellestays.com/guides/king-two-queens-or-connecting-rooms/ | UPGRADE (connecting, adjoining, adjacent from Marriott, Hilton, IHG)
+- https://noravellestays.com/hotels/near/nashville-airport/ | UPGRADE (check another hotel box, shuttle guide link)
+- https://noravellestays.com/guides/what-are-hotel-resort-fees/ | TRIAGE (contextual link to incidental holds)
